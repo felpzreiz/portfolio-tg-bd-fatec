@@ -1,54 +1,58 @@
 # Portfólio Banco de Dados
 
-### Índice
+<div align="center">
+<img src="assets/portfolio_banner.png" alt="Tela Home do Sistema de Avaliação PACER" width="100%">
+</div>
+<br>
 
-- [Descrição](#descrição)
+<details>
+<summary><h4 style="display: inline">Índice</h3></summary>
+
+- [Introdução](#introdução)
 - [Visão Geral dos Projetos](#visão-geral-dos-projetos)
-- [1º - Semestre 2024 - 1](#1º---semestre-2024---1)
-    - [O Projeto](#o-projeto)
-    - [Contribuições Individuais](#contribuições-individuais)
-    - [Hard Skills](#hard-skills)
-    - [Soft Skills](#soft-skills)
-- [2º - Semestre 2024 - 2](#2º---semestre-2024---2)
-    - [O Projeto](#o-projeto-1)
-    - [Contribuições Individuais](#contribuições-individuais-1)
-    - [Hard Skills](#hard-skills-1)
-    - [Soft Skills](#soft-skills-1)
-- [3º - Semestre 2025 - 1](#3º---semestre-2025---1)
-    - [O Projeto](#o-projeto-2)
-    - [Contribuições Individuais](#contribuições-individuais-2)
-    - [Hard Skills](#hard-skills-2)
-    - [Soft Skills](#soft-skills-2)
-- [4º - Semestre 2025 - 2](#4º---semestre-2025---2)
-    - [O Projeto](#o-projeto-3)
-    - [Contribuições Individuais](#contribuições-individuais-3)
-    - [Hard Skills](#hard-skills-3)
-    - [Soft Skills](#soft-skills-3)
-- [5º - Semestre 2026 - 1](#5º---semestre-2026---1)
-    - [O Projeto](#o-projeto-4)
-    - [Contribuições Individuais](#contribuições-individuais-4)
-    - [Hard Skills](#hard-skills-4)
-    - [Soft Skills](#soft-skills-4)
-- [6º - Semestre 2026 - 2](#6º---semestre-2026---2)
+- [1º Semestre 2024-1](#1º-semestre-2024-1)
+  - [Descrição](#descrição)
+  - [Contribuições Individuais](#contribuições-individuais)
+  - [Hard Skills](#hard-skills)
+  - [Soft Skills](#soft-skills)
+- [2º Semestre 2024-2](#2º-semestre-2024-2)
+  - [Descrição](#descrição-1)
+  - [Contribuições Individuais](#contribuições-individuais-1)
+  - [Hard Skills](#hard-skills-1)
+  - [Soft Skills](#soft-skills-1)
+- [3º Semestre 2025-1](#3º-semestre-2025-1)
+  - [Descrição](#descrição-2)
+  - [Contribuições Individuais](#contribuições-individuais-2)
+  - [Hard Skills](#hard-skills-2)
+  - [Soft Skills](#soft-skills-2)
+- [4º Semestre 2025-2](#4º-semestre-2025-2)
+  - [Descrição](#descrição-3)
+  - [Contribuições Individuais](#contribuições-individuais-3)
+  - [Hard Skills](#hard-skills-3)
+  - [Soft Skills](#soft-skills-3)
+- [5º Semestre 2026-1](#5º-semestre-2026-1)
+  - [Descrição](#descrição-4)
+  - [Contribuições Individuais](#contribuições-individuais-4)
+  - [Hard Skills](#hard-skills-4)
+  - [Soft Skills](#soft-skills-4)
+- [6º Semestre 2026-2](#6º-semestre-2026-2)
 
-## Descrição 
+</details>
 
-Atualmente, estou no último semestre do curso de Tecnologia em Banco de Dados pela FATEC São José dos Campos – Prof. Jessen Vidal.
+## Introdução 
 
-Minha trajetória na área de tecnologia começou em 2024, durante a graduação, e desde então venho construindo experiência na área de dados. Atualmente, atuo como **Analista de Dados** na Quero Educação, trabalhando principalmente com Python, SQL, PySpark e Pandas em atividades de modelagem, processamento e análise de dados. No dia a dia, desenvolvo soluções que vão desde relatórios e indicadores para acompanhamento de KPIs até modelos preditivos, análises estatísticas e experimentos voltados à avaliação de hipóteses e estratégias de precificação.
+Atualmente, estou no último semestre de Tecnologia em Banco de Dados pela FATEC São José dos Campos Prof. Jessen Vidal. Escolhi o curso de Banco de Dados pela grade de disciplinas que mesclam administração de Banco de Dados e desenvolvimento de Software, além da abordagem prática durante o curso.
 
-Ao longo da graduação, desenvolvi uma base em modelagem, implementação e administração de bancos de dados, engenharia de software e desenvolvimento de aplicações. Também tive contato com diferentes etapas do ciclo de dados, incluindo processamento, armazenamento, integração e análise.
+Durante a graduação, desenvolvi conhecimentos em bancos de dados, engenharia de software e desenvolvimento de aplicações, além de experiência prática com projetos reais utilizando Scrum. 
 
-Um dos principais diferenciais da formação foi a Aprendizagem por Projetos Integrados (API), que permitiu aplicar os conhecimentos adquiridos em projetos desenvolvidos para demandas reais de empresas de tecnologia. Esses projetos foram conduzidos utilizando Scrum, com sprints de três semanas e participação nas principais cerimônias e responsabilidades do framework, proporcionando uma experiência prática próxima à dinâmica do mercado.
-
-Profissionalmente, busco consolidar uma base sólida em Engenharia de Dados, Analytics Engineering e Data Science, enquanto direciono minha especialização para Estatística e análise experimental. Meu objetivo é aprofundar meus conhecimentos em métodos estatísticos para testagem de hipóteses e modelagem analítica e preditiva.
+Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, PySpark e Pandas em projetos de modelagem, processamento e análise de dados, incluindo KPIs, modelos preditivos, análises estatísticas e experimentos de precificação. Atualmente, busco me especializar em Engenharia de Dados, Analytics Engineering e Data Science, com foco em Estatística, testes de hipóteses e análise experimental.
 
 ## Visão Geral dos Projetos
 
 | Semestre | Equipe | Projeto | Parceiro | Meu papel | Stack principal | Repositório |
 |:---:|:---|:---|:---|:---|:---|:---:|
-| 1º · 2024-1 | AlphaCode | Calculadora Científica | — | Scrum Master e Dev | TypeScript, JavaScript, HTML/CSS | [🔗](https://github.com/GustavoNMendes01/fatec-API-01) |
-| 2º · 2024-2 | AlphaCode | Sistema de Avaliação PACER | — | Scrum Master e Dev | Java, JavaFX, PostgreSQL, JDBC | [🔗](https://github.com/felpzreiz/API-Sistema-de-Avaliacao-PACER) |
+| 1º · 2024-1 | AlphaCode | Calculadora Científica | CADI · Fatec SJC | Scrum Master e Dev | TypeScript, JavaScript, HTML/CSS | [🔗](https://github.com/GustavoNMendes01/fatec-API-01) |
+| 2º · 2024-2 | AlphaCode | Sistema de Avaliação PACER | CADI · Fatec SJC | Scrum Master e Dev | Java, JavaFX, PostgreSQL, JDBC | [🔗](https://github.com/felpzreiz/API-Sistema-de-Avaliacao-PACER) |
 | 3º · 2025-1 | Steam Ducks | Pontual | Altave | Dev Front-end e Integração | Vue.js, Java/Spring Boot, Supabase | [🔗](https://github.com/Steam-Ducks/point-system) |
 | 4º · 2025-2 | Steam Ducks | Trafegou | Prefeitura de SJC | Dev Full-Stack | Java/Spring Boot, Vue.js, TypeScript, Docker | [🔗](https://github.com/Steam-Ducks/traffic-monitoring-system) |
 | 5º · 2026-1 | Steam Ducks | SCAR | SIATT | Dev Full-Stack (foco em Dados) | Python/Django, FastAPI, PostgreSQL, AWS S3, Vue.js, Docker | [🔗](https://github.com/Steam-Ducks/strategic-cost-analytics) [🔗](https://github.com/Steam-Ducks/sca-api) |
@@ -56,14 +60,16 @@ Profissionalmente, busco consolidar uma base sólida em Engenharia de Dados, Ana
 
 ## 1º - Semestre 2024 - 1
 
-**Equipe:** AlphaCode &nbsp;·&nbsp; **Projeto:** Calculadora Científica &nbsp;·&nbsp; **Parceiro:** projeto acadêmico, sem empresa parceira <br>
+**Equipe:** AlphaCode &nbsp;·&nbsp; **Projeto:** Calculadora Científica &nbsp;·&nbsp; **Parceiro:** CADI — Fatec São José dos Campos <br>
 **Meu papel:** Scrum Master e Desenvolvedor &nbsp;·&nbsp; **Repositório:** [fatec-API-01](https://github.com/GustavoNMendes01/fatec-API-01)
 
-### O Projeto
+### Descrição
 
-Primeiro projeto integrador do curso: uma calculadora científica capaz de executar, além das quatro operações básicas, cálculo fatorial, resolução de equações de 2º grau, conversão entre bases numéricas, concatenação de strings e juros simples e compostos.
+**Parceiro:** O CADI (Centro de Aprendizagem em Desenvolvimento e Integração) é o núcleo da Fatec São José dos Campos responsável por conduzir a Aprendizagem por Projetos Integrados. Ele atua como cliente dos projetos que ainda não têm empresa externa vinculada, definindo o escopo, acompanhando as sprints e avaliando as entregas com o mesmo rigor de um parceiro de mercado.
 
-O desenvolvimento aconteceu em quatro sprints. Começamos escrevendo os algoritmos em pseudocódigo no VisualG, para amadurecer a lógica sem a barreira da sintaxe, e depois reescrevemos todo o produto em TypeScript, com uma interface web em HTML e CSS.
+**Problema:** No primeiro semestre, nenhum integrante da equipe tinha experiência anterior com programação nem com trabalho em equipe orientado a processo. A demanda do CADI era formar essa base: exercitar a construção de algoritmos do zero e, ao mesmo tempo, colocar oito pessoas para entregar um mesmo produto sob Scrum, com backlog, sprints e cerimônias.
+
+**Solução:** Uma calculadora científica capaz de executar, além das quatro operações básicas, cálculo fatorial, resolução de equações de 2º grau, conversão entre bases numéricas, concatenação de strings e juros simples e compostos. O desenvolvimento aconteceu em quatro sprints: começamos escrevendo os algoritmos em pseudocódigo no VisualG, para amadurecer a lógica sem a barreira da sintaxe, e depois reescrevemos todo o produto em TypeScript, com uma interface web em HTML e CSS.
 
 ### Contribuições Individuais
 
@@ -110,33 +116,37 @@ O desenvolvimento aconteceu em quatro sprints. Começamos escrevendo os algoritm
 
 #### <b>Hard Skills</b>
 
-- Lógica de Programação: construção de algoritmos do zero, com condicionais, laços e tratamento de entrada.
+> Escala de proficiência: `Básico` uso pontual, com apoio · `Intermediário` uso autônomo no dia a dia · `Avançado` uso profissional recorrente, com decisões de design.
 
-- Pseudocódigo (VisualG): modelagem da lógica antes da implementação em linguagem real.
+- **Lógica de Programação** — `Avançado` · construção de algoritmos do zero, com condicionais, laços e tratamento de entrada.
 
-- TypeScript e JavaScript: reescrita do produto final em linguagem tipada, com organização em módulos.
+- **TypeScript e JavaScript** — `Básico` · reescrita do produto final em linguagem tipada, com organização em módulos.
 
-- HTML e CSS: construção da interface web da calculadora.
+- **HTML e CSS** — `Básico` · construção da interface web da calculadora.
 
-- Matemática Aplicada: conversão entre bases numéricas e fórmulas de juros simples e compostos.
+- **Matemática Aplicada** — `Intermediário` · conversão entre bases numéricas e fórmulas de juros simples e compostos.
 
-- Git e GitHub: versionamento, organização de repositório e histórico de commits.
+- **Git e GitHub** — `Avançado` · versionamento, organização de repositório e histórico de commits.
 
-- Documentação Ágil: escrita e manutenção de backlog do produto e backlog por sprint.
+- **Documentação Ágil** — `Avançado` · escrita e manutenção de backlog do produto e backlog por sprint.
 
 #### <b>Soft Skills</b>
 
-- Liderança servidora: primeira experiência conduzindo uma equipe como Scrum Master.
+<details>
+    <summary><b>Liderança</b></summary><br>
+        <p>
+            Fui Scrum Master de uma equipe de oito integrantes, nenhum com experiência anterior em programação. Concentrar o desenvolvimento em mim seria mais rápido, mas dividi a calculadora em operações independentes e acompanhei cada dupla para destravar o que aparecia pelo caminho. As quatro sprints fecharam com todas as operações entregues e com todos tendo escrito código.
+        </p>
+</details>
+<br>
 
-- Facilitação: condução das cerimônias e mediação das decisões do time.
-
-- Planejamento: divisão e priorização de tarefas entre oito integrantes.
-
-- Comunicação: alinhamento constante entre membros com níveis de experiência diferentes.
-
-- Gestão de tempo: organização das entregas dentro do ciclo de cada sprint.
-
-- Trabalho em equipe: primeiro contato com desenvolvimento colaborativo e código compartilhado.
+<details>
+    <summary><b>Planejamento</b></summary><br>
+        <p>
+            Na primeira sprint ninguém tinha clareza da divisão de tarefas e dois integrantes acabaram fazendo o mesmo trabalho. Passei a manter o backlog do produto e o de cada sprint no README, com prioridade, sprint de entrega e status. A equipe ganhou um ponto único de consulta do andamento e o retrabalho não voltou a acontecer.
+        </p>
+</details>
+<br>
 
 ## 2º - Semestre 2024 - 2
 
@@ -145,20 +155,22 @@ O desenvolvimento aconteceu em quatro sprints. Começamos escrevendo os algoritm
 </div>
 <br>
 
-**Equipe:** AlphaCode &nbsp;·&nbsp; **Projeto:** Sistema de Avaliação PACER &nbsp;·&nbsp; **Parceiro:** projeto acadêmico, sem empresa parceira <br>
+**Equipe:** AlphaCode &nbsp;·&nbsp; **Projeto:** Sistema de Avaliação PACER &nbsp;·&nbsp; **Parceiro:** CADI — Fatec São José dos Campos <br>
 **Meu papel:** Scrum Master e Desenvolvedor &nbsp;·&nbsp; **Repositório:** [API-Sistema-de-Avaliacao-PACER](https://github.com/felpzreiz/API-Sistema-de-Avaliacao-PACER)
 
-### O Projeto
+### Descrição
 
-Aplicação desktop para dar autonomia ao processo de avaliação por pares dentro de uma instituição de ensino. O professor cadastra os alunos, monta os grupos, define o calendário de sprints e os critérios de avaliação; os alunos, por sua vez, se autoavaliam e avaliam os colegas de equipe ao final de cada sprint. O sistema calcula a média por aluno e por critério, eliminando a digitação manual de notas e o retrabalho que ela gera.
+**Parceiro:** CADI — Centro de Aprendizagem em Desenvolvimento e Integração da Fatec São José dos Campos, núcleo que coordena a Aprendizagem por Projetos Integrados e atua como cliente do projeto. A demanda partiu da própria operação do CADI: o processo de avaliação por pares (PACER) que ele aplica a todas as equipes a cada sprint.
 
-O produto foi desenvolvido em Java, com interface gráfica em JavaFX (Scene Builder) e banco de dados PostgreSQL acessado via JDBC. A gestão do projeto foi feita no Jira e no Miro, e o repositório era meu, o que me deixou também na posição de mantenedor do fluxo de branches e Pull Requests.
+**Problema:** A avaliação por pares era conduzida manualmente. O professor precisava distribuir os formulários, recolher as notas de cada aluno sobre si mesmo e sobre os colegas de equipe e digitar tudo em planilha para calcular as médias por aluno e por critério. Além do tempo consumido, a digitação manual abria espaço para erro em uma nota que compõe a avaliação formal do estudante.
+
+**Solução:** Uma aplicação desktop que dá autonomia ao processo. O professor cadastra os alunos, monta os grupos, define o calendário de sprints e os critérios de avaliação; os alunos se autoavaliam e avaliam os colegas ao final de cada sprint. O sistema calcula a média por aluno e por critério, eliminando a digitação manual e o retrabalho que ela gera. O produto foi desenvolvido em Java, com interface gráfica em JavaFX (Scene Builder) e banco de dados PostgreSQL acessado via JDBC. A gestão do projeto foi feita no Jira e no Miro.
 
 ### Contribuições Individuais
 
 <details> 
     <summary><b>Liderança da equipe como Scrum Master</b></summary><br> <p> 
-        Atuei como Scrum Master da equipe, organizando as cerimônias ágeis (daily meetings, sprint planning e retrospectivas), auxiliando na remoção de impedimentos e garantindo que o time seguisse os princípios do Scrum. Também promovi a comunicação entre os membros e o foco no cumprimento dos prazos definidos para cada sprint, além de manter a documentação do projeto — README, backlog, Definition of Ready, Definition of Done e identidade visual — sempre atualizada.
+        Atuei como Scrum Master da equipe, organizando as cerimônias ágeis (daily, sprint planning e retrospectivas), auxiliando na remoção de impedimentos e garantindo que o time seguisse os princípios do Scrum. Também promovi a comunicação entre os membros e o foco no cumprimento dos prazos definidos para cada sprint, além de manter a documentação do projeto (README, backlog, Definition of Ready, Definition of Done e identidade visual) sempre atualizada.
     </p> 
 </details>
 <br> 
@@ -208,39 +220,30 @@ O produto foi desenvolvido em Java, com interface gráfica em JavaFX (Scene Buil
 
 #### <b>Hard Skills</b>
 
-- Java: implementação de classes e lógica de negócio.
+- **Java** — `Intermediário` · implementação de classes e lógica de negócio.
 
-- JavaFX e FXML: criação de interface gráfica com Scene Builder para interação do usuário.
+- **JavaFX e FXML** — `Básico` · criação de interface gráfica com Scene Builder para interação do usuário.
 
-- PostgreSQL: manipulação e administração de banco de dados relacional.
+- **PostgreSQL** — `Avançado` · manipulação e administração de banco de dados relacional.
 
-- JDBC: conexão entre aplicação Java e banco de dados.
+- **JDBC** — `Intermediário` · conexão entre aplicação Java e banco de dados.
 
-- SQL Analítico: consultas com JOIN, agregações e cálculo de médias.
+- **SQL** — `Avançado` · consultas com JOIN, agregações e cálculo de médias.
 
-- DAO Pattern: implementação de CRUD com separação de responsabilidades.
+- **DAO** — `Intermediário` · implementação de CRUD com separação de responsabilidades.
 
-- Importação de Dados: leitura, parse e validação de arquivos CSV.
+- **Modelagem de Dados** — `Avançado` · construção do modelo DER e das restrições de integridade.
 
-- Modelagem de Dados: construção do modelo DER e das restrições de integridade.
-
-- Jira e Miro: gestão de backlog e de tarefas da equipe.
+- **Jira e Miro** — `Avançado` · gestão de backlog e de tarefas da equipe.
 
 #### <b>Soft Skills</b>
 
-- Liderança: atuação como Scrum Master, conduzindo a equipe.
-
-- Trabalho em equipe: colaboração no desenvolvimento conjunto da aplicação.
-
-- Comunicação eficaz: facilitação do alinhamento entre os membros do time.
-
-- Organização: estruturação de tarefas dentro de sprints e manutenção da documentação.
-
-- Gestão de tempo: priorização de demandas e cumprimento de prazos.
-
-- Resolução de problemas: identificação e superação de impedimentos técnicos.
-
-- Adaptabilidade: ajustes de planejamento conforme o andamento do projeto.
+<details>
+    <summary><b>Organização</b></summary><br>
+        <p>
+            No começo do projeto os commits iam direto para a <code>main</code>, e um merge malfeito custou à equipe o retrabalho de recuperar o código de dois integrantes. Criei um fluxo com uma branch por sprint (<code>sprint1</code> a <code>sprint4</code>) e integração à <code>main</code> apenas por Pull Request, documentando o passo a passo para quem nunca tinha usado versionamento. O histórico ficou legível por ciclo de entrega, o que ajudou a mostrar a evolução do produto na apresentação final.
+        </p>
+</details>
 
 ## 3º - Semestre 2025 - 1
 
@@ -263,13 +266,13 @@ O produto foi desenvolvido em Java, com interface gráfica em JavaFX (Scene Buil
 **Equipe:** Steam Ducks &nbsp;·&nbsp; **Projeto:** Pontual &nbsp;·&nbsp; **Parceiro:** Altave <br>
 **Meu papel:** Desenvolvedor Front-end, com forte atuação na integração com a API &nbsp;·&nbsp; **Repositório:** [point-system](https://github.com/Steam-Ducks/point-system)
 
-> **Sobre a Altave:** empresa brasileira de tecnologia especializada em monitoramento inteligente por análise de vídeo com inteligência artificial, com atuação em agronegócio, energia, óleo e gás, portos, mineração e defesa.
+### Descrição
 
-### O Projeto
+**Parceiro:** Altave — empresa brasileira de tecnologia especializada em monitoramento inteligente por análise de vídeo com inteligência artificial. Atua em agronegócio, energia, óleo e gás, portos, mineração e defesa, setores em que boa parte da operação de campo é executada por equipes de empresas terceiras.
 
-O desafio proposto pela Altave era controlar a jornada de colaboradores de empresas terceiras dentro de uma área de manutenção. O Pontual é uma aplicação web que centraliza o cadastro de empresas e profissionais, registra as marcações de ponto, permite filtrar as consultas por data, empresa e profissional, apresenta um dashboard com gráficos e possibilita a extração de relatórios para análise detalhada de cada manutenção.
+**Problema:** A Altave precisava controlar a jornada de colaboradores de empresas terceiras dentro de uma área de manutenção. Sem um sistema próprio, o acompanhamento das horas dessas equipes dependia de controle manual, o que dificultava auditar quem esteve em campo, por quanto tempo, e conferir o que era efetivamente cobrado ao final de cada manutenção.
 
-O front-end foi desenvolvido em Vue.js, o back-end em Java com Spring Boot expondo uma API REST, e o banco no Supabase, baseado em PostgreSQL. O repositório principal organiza o cliente e o servidor como submódulos Git (`ps-client` e `ps-server`), e a gestão do backlog foi feita no Jira.
+**Solução:** A Pontual é uma aplicação web que centraliza o cadastro de empresas e profissionais, registra as marcações de ponto, permite filtrar as consultas por data, empresa e profissional, apresenta um dashboard com gráficos e possibilita a extração de relatórios para análise detalhada de cada manutenção. O front-end foi desenvolvido em Vue.js, o back-end em Java com Spring Boot expondo uma API REST, e o banco no Supabase, baseado em PostgreSQL. O repositório principal organiza o cliente e o servidor como submódulos Git (`ps-client` e `ps-server`), e a gestão do backlog foi feita no Jira.
 
 ### Contribuições Individuais
 
@@ -305,56 +308,42 @@ O front-end foi desenvolvido em Vue.js, o back-end em Java com Spring Boot expon
 </details>
 <br>
 
-<details>
-    <summary><b>Integração Front e Back</b></summary><br>
-        <p>
-            Integração com o back-end em Java, conectando o front-end aos endpoints REST do sistema, permitindo o carregamento dinâmico de dados, ordenação e formatação de informações como datas e horários, e garantindo que todas as alterações feitas na interface fossem refletidas corretamente no banco de dados.
-        </p>
-</details>
-
 ### Aprendizados
 
 #### <b>Hard Skills</b>
 
-- Vue.js: desenvolvimento de aplicações web interativas e componentizadas.
+- **Vue.js** — `Intermediário` · desenvolvimento de aplicações web interativas e componentizadas.
 
-- JavaScript: criação de interfaces dinâmicas e responsivas.
+- **JavaScript** — `Intermediário` · criação de interfaces dinâmicas e responsivas.
 
-- Integração Front-end/Back-end: consumo de endpoints REST expostos por uma API em Java com Spring Boot.
+- **Integração Front-end/Back-end** — `Avançado` · consumo de endpoints REST expostos por uma API em Java com Spring Boot.
 
-- DataTables: paginação, filtros e customização de componentes de listagem.
+- **UI/UX Design** — `Básico` · aplicação de identidade visual (cores, tipografia e componentes).
 
-- Máscaras e Formatação: entrada monetária e tratamento de datas e horários.
+- **Figma to Code** — `Básico` · tradução de protótipos do Figma para componentes Vue.js.
 
-- Regras de Negócio Temporais: cálculo de jornada em turnos que atravessam a meia-noite.
+- **Rastreabilidade** — `Avançado` · implementação de histórico de alterações em linha do tempo.
 
-- UI/UX Design Implementation: aplicação de identidade visual (cores, tipografia e componentes).
+- **Supabase e PostgreSQL** — `Intermediário` · consumo de dados de um banco relacional gerenciado.
 
-- Figma to Code: tradução de protótipos do Figma para componentes Vue.js.
-
-- Rastreabilidade: implementação de histórico de alterações em linha do tempo.
-
-- Supabase e PostgreSQL: consumo de dados de um banco relacional gerenciado.
-
-- Git com Submódulos: trabalho em repositório com cliente e servidor versionados separadamente.
+- **Git com Submódulos** — `Intermediário` · trabalho em repositório com cliente e servidor versionados separadamente.
 
 #### <b>Soft Skills</b>
 
-- Comunicação eficaz: troca clara de informações durante dailies, reviews e retrospectivas.
+<details>
+    <summary><b>Resolução de Problemas</b></summary><br>
+        <p>
+            Conferindo o cálculo de horas trabalhadas em uma amostra de registros, encontrei jornadas com total negativo. O código assumia que entrada e saída aconteciam no mesmo dia, o que falha no turno noturno, comum na operação de manutenção do cliente e pouco presente nos dados de teste. Tratei a jornada que atravessa a meia-noite e revisei os demais pontos de data e hora do sistema, já que o erro atingia uma das principais funcionalidades do produto.
+        </p>
+</details>
+<br>
 
-- Gestão de tempo: organização de tarefas e cumprimento de prazos em sprints.
-
-- Adaptabilidade: capacidade de ajustar prioridades e implementar feedbacks rapidamente.
-
-- Resolução de problemas: atuação proativa diante de desafios técnicos e funcionais.
-
-- Pensamento crítico: análise das demandas e do impacto das soluções no produto.
-
-- Autonomia e proatividade: entrega de valor contínua sem necessidade de supervisão constante.
-
-- Colaboração ágil: aplicação de práticas Scrum (planning, backlog grooming, sprint review).
-
-- Relacionamento com o cliente: primeiro contato com uma empresa parceira real e seus requisitos.
+<details>
+    <summary><b>Adaptabilidade</b></summary><br>
+        <p>
+            O espelho de ponto e o histórico de alterações passaram por três formatos em sprints seguidas: o modal de registros, o redesenho da tabela após o feedback de pouca legibilidade com muitos dados e uma nova integração quando o endpoint mudou de contrato. Preferi tratar cada retorno como informação nova sobre o problema a defender a versão que já estava pronta.
+        </p>
+</details>
 
 ## 4º - Semestre 2025 - 2
 
@@ -366,11 +355,13 @@ O front-end foi desenvolvido em Vue.js, o back-end em Java com Spring Boot expon
 **Equipe:** Steam Ducks &nbsp;·&nbsp; **Projeto:** Trafegou &nbsp;·&nbsp; **Parceiro:** Prefeitura de São José dos Campos <br>
 **Meu papel:** Desenvolvedor Full-Stack &nbsp;·&nbsp; **Repositório:** [traffic-monitoring-system](https://github.com/Steam-Ducks/traffic-monitoring-system)
 
-> **Sobre a Prefeitura de São José dos Campos:** administração pública municipal de uma das maiores cidades do interior paulista. A demanda partiu da área de mobilidade urbana, que precisava acompanhar continuamente a situação do tráfego da cidade.
+### Descrição
 
-### O Projeto
+**Parceiro:** Prefeitura de São José dos Campos — administração pública municipal de uma das maiores cidades do interior paulista. A demanda partiu da área de mobilidade urbana, responsável por planejar e operar o trânsito do município.
 
-O Trafegou é um portal de monitoramento inteligente de tráfego. O sistema processa os dados recebidos em planilhas CSV, calcula indicadores de mobilidade e atribui a cada região da cidade um nível de 1 (tráfego fluindo) a 5 (tráfego crítico), além de um índice consolidado geral. Tudo é apresentado em um dashboard georreferenciado, com mapa interativo e cards por região, e cada nota é auditável: o gestor consegue abrir o detalhamento dos indicadores que compõem a avaliação. Quando um nível crítico é atingido, o sistema dispara automaticamente um alerta vinculado a um protocolo de ação, que o gestor responde, registra as providências e encerra.
+**Problema:** A área de mobilidade recebia dados de tráfego em planilhas, mas não tinha como transformá-los em uma leitura contínua da situação da cidade. Faltava um critério objetivo para dizer qual região está crítica, uma forma de perceber a degradação no momento em que ela acontece — e não dias depois — e um registro do que foi feito em resposta a cada ocorrência.
+
+**Solução:** O Trafegou é um portal de monitoramento inteligente de tráfego. O sistema processa os dados recebidos em planilhas CSV, calcula indicadores de mobilidade e atribui a cada região da cidade um nível de 1 (tráfego fluindo) a 5 (tráfego crítico), além de um índice consolidado geral. Tudo é apresentado em um dashboard georreferenciado, com mapa interativo e cards por região, e cada nota é auditável: o gestor consegue abrir o detalhamento dos indicadores que compõem a avaliação. Quando um nível crítico é atingido, o sistema dispara automaticamente um alerta vinculado a um protocolo de ação, que o gestor responde, registra as providências e encerra.
 
 O back-end foi construído em Java com Spring Boot e o front-end em Vue.js com TypeScript, ambos containerizados com Docker e versionados como submódulos (`tms-server` e `tms-client`).
 
@@ -379,13 +370,13 @@ O back-end foi construído em Java com Spring Boot e o front-end em Vue.js com T
 <details>
     <summary><b>Modelagem e cálculo dos indicadores de tráfego</b></summary><br>
         <p>
-            Trabalhei diretamente no coração analítico do produto. Implementei o cálculo da densidade de tráfego e da taxa de conformidade, criando as métricas agregadas na camada de consulta ao banco. Em seguida, expandi o modelo com novas métricas e implementei o nível geral ponderado, que combina os indicadores com pesos diferentes para produzir a nota consolidada de cada região. Também identifiquei e corrigi um erro no cálculo de um dos indicadores que distorcia a classificação.
+            Trabalhei diretamente na parte analítica do produto. Implementei o cálculo da densidade de tráfego e da taxa de conformidade, criando as métricas agregadas na camada de consulta ao banco. Em seguida, expandi o modelo com novas métricas e implementei o nível geral ponderado, que combina os indicadores com pesos diferentes para produzir a nota consolidada de cada região. Também identifiquei e corrigi um erro no cálculo de um dos indicadores que distorcia a classificação.
         </p>
 </details>
 <br>
 
 <details>
-    <summary><b>Strategy Pattern para os indicadores</b></summary><br>
+    <summary><b>Implementação de Strategy Pattern para os indicadores</b></summary><br>
         <p>
             Em vez de acumular condicionais para cada tipo de indicador, estruturei os indicadores atrás de uma interface comum aplicando o Strategy Pattern. Cada métrica passou a ser uma implementação independente, o que permitiu adicionar novos indicadores ao cálculo do nível sem alterar o código já existente — importante em um projeto em que o modelo de cálculo evoluiu a cada sprint.
         </p>
@@ -411,7 +402,7 @@ O back-end foi construído em Java com Spring Boot e o front-end em Vue.js com T
 <details>
     <summary><b>Dashboard e visualização de dados</b></summary><br>
         <p>
-            No front-end, fiz a conexão entre back-end e interface e desenvolvi a lógica dos gráficos do dashboard: velocidade média semanal, velocidade por hora e taxa de conformidade. Na sprint final, construí os utilitários de tendência e o indicador que mostra se cada métrica está melhorando ou piorando em relação ao período anterior — funcionalidade que responde diretamente à necessidade do gestor de saber se as ações tomadas surtiram efeito.
+            No front-end, fiz a conexão entre back-end e interface e desenvolvi a lógica dos gráficos do dashboard: velocidade média semanal, velocidade por hora e taxa de conformidade. Na sprint final, construí os utilitários de tendência e o indicador que mostra se cada métrica está melhorando ou piorando em relação ao período anterior: funcionalidade que responde diretamente à necessidade do gestor de saber se as ações tomadas surtiram efeito.
         </p>
 </details>
 
@@ -419,39 +410,43 @@ O back-end foi construído em Java com Spring Boot e o front-end em Vue.js com T
 
 #### <b>Hard Skills</b>
 
-- Java e Spring Boot: desenvolvimento em arquitetura de camadas (Controller, Service, Repository e DTO).
+- **Java e Spring Boot** — `Intermediário` · desenvolvimento em arquitetura de camadas (Controller, Service, Repository e DTO).
 
-- Strategy Pattern: design orientado a interfaces para tornar o cálculo de indicadores extensível.
+- **Strategy Pattern** — `Intermediário` · design orientado a interfaces para tornar o cálculo de indicadores extensível.
 
-- SQL Analítico: queries com métricas agregadas e séries temporais sobre dados de tráfego.
+- **SQL** — `Avançado` · queries com métricas agregadas e séries temporais sobre dados de tráfego.
 
-- Modelagem de Indicadores: definição de fórmulas, pesos e thresholds de categorização.
+- **Modelagem de Indicadores** — `Avançado` · definição de fórmulas, pesos e thresholds de categorização.
 
-- Regras de Alerta: disparo automático por threshold vinculado a protocolos de ação.
+- **Regras de Alerta** — `Intermediário` · disparo automático por threshold vinculado a protocolos de ação.
 
-- Vue.js e TypeScript: desenvolvimento de front-end tipado.
+- **Vue.js e TypeScript** — `Intermediário` · desenvolvimento de front-end tipado.
 
-- Visualização de Dados: gráficos de velocidade, conformidade e tendência período a período.
+- **Visualização de Dados** — `Avançado` · gráficos de velocidade, conformidade e tendência período a período.
 
-- Docker: containerização do cliente e do servidor.
+- **Docker** — `Intermediário` · containerização do cliente e do servidor.
 
-- Git com Submódulos: trabalho simultâneo em dois repositórios versionados no projeto principal.
+- **Git com Submódulos** — `Intermediário` · trabalho simultâneo em dois repositórios versionados no projeto principal.
 
-- Jira: gestão de tarefas e rastreabilidade das entregas por card.
+- **Jira** — `Avançado` · gestão de tarefas e rastreabilidade das entregas por card.
 
 #### <b>Soft Skills</b>
 
-- Tradução de negócio para métrica: transformar uma necessidade da gestão pública em fórmula e indicador.
+<details>
+    <summary><b>Pensamento analítico</b></summary><br>
+        <p>
+            Depois de rodar o cálculo dos indicadores sobre a base completa, conferi a classificação região por região e uma delas aparecia como crítica mesmo com os dados de velocidade indicando trânsito fluindo. Como nada acusava erro, refiz o cálculo à mão e encontrei a distorção na fórmula de um dos indicadores, que corrigi antes de revalidar as demais regiões.
+        </p>
+</details>
+<br>
 
-- Comunicação com cliente público: entendimento de requisitos de um parceiro com processos formais.
-
-- Pensamento analítico: análise crítica dos resultados dos cálculos e identificação de distorções.
-
-- Colaboração entre front e back: alinhamento de contratos de API dentro da própria equipe.
-
-- Autonomia: condução de funcionalidades de ponta a ponta, do banco ao gráfico.
-
-- Adaptabilidade: evolução do modelo de cálculo a cada sprint conforme novos dados e feedbacks.
+<details>
+    <summary><b>Tradução de negócio para métrica</b></summary><br>
+        <p>
+            A demanda da Prefeitura era saber onde o trânsito estava ruim, o que não se implementa da forma como chegou. Junto com a equipe, decompus o pedido em indicadores mensuráveis a partir dos dados disponíveis e implementei o nível geral ponderado, que consolida esses indicadores em uma nota de 1 a 5 por região. Mantive a nota auditável, com o detalhamento do que a compõe, porque um número sem explicação não sustenta decisão em gestão pública.
+        </p>
+</details>
+<br>
 
 ## 5º - Semestre 2026 - 1
 
@@ -463,13 +458,13 @@ O back-end foi construído em Java com Spring Boot e o front-end em Vue.js com T
 **Equipe:** Steam Ducks &nbsp;·&nbsp; **Projeto:** SCAR &nbsp;·&nbsp; **Parceiro:** SIATT <br>
 **Meu papel:** Desenvolvedor Full-Stack, com foco em Engenharia de Dados &nbsp;·&nbsp; **Repositórios:** [strategic-cost-analytics](https://github.com/Steam-Ducks/strategic-cost-analytics) e [sca-api](https://github.com/Steam-Ducks/sca-api)
 
-> **Sobre a SIATT:** Sistemas Integrados de Alto Teor Tecnológico é uma empresa brasileira de defesa, especializada em sistemas embarcados críticos e mísseis inteligentes, responsável por iniciativas como o MANSUP, míssil antinavio de superfície desenvolvido para a Marinha do Brasil.
+### Descrição
 
-### O Projeto
+**Parceiro:** SIATT — Sistemas Integrados de Alto Teor Tecnológico, empresa brasileira de defesa especializada em sistemas embarcados críticos e mísseis inteligentes, responsável por iniciativas como o MANSUP, míssil antinavio de superfície desenvolvido para a Marinha do Brasil. É um setor regulado, de contratos longos e orçamentos plurianuais.
 
-O SCAR (Sistema de Controle e Acompanhamento de Recursos) é um Data Warehouse com uma plataforma analítica sobre ele, criado para dar visibilidade aos custos de programas estratégicos da SIATT. A solução consolida dados de materiais, horas técnicas, projetos, programas e indicadores orçamentários, permitindo análise multidimensional por tempo, programa, projeto, material, colaborador e status financeiro.
+**Problema:** Os dados de custo dos programas estratégicos da SIATT estavam espalhados entre materiais, horas técnicas, projetos e orçamento, em fontes separadas. Sem uma base consolidada, responder a perguntas básicas de gestão — quanto este projeto já consumiu em materiais, qual o desvio em relação ao orçado, quais projetos estão em risco de estouro — exigia trabalho manual de consolidação, e a resposta chegava tarde demais para mudar a decisão.
 
-O sistema responde a perguntas como: quanto cada projeto gastou em materiais, qual o custo real consolidado por programa, como os custos evoluem ao longo do tempo, qual o desvio percentual em relação ao orçamento e quais projetos estão em risco de estouro.
+**Solução.** O SCAR (Sistema de Controle e Acompanhamento de Recursos) é um Data Warehouse com uma plataforma analítica sobre ele. A solução consolida dados de materiais, horas técnicas, projetos, programas e indicadores orçamentários, permitindo análise multidimensional por tempo, programa, projeto, material, colaborador e status financeiro. O sistema responde a perguntas como: quanto cada projeto gastou em materiais, qual o custo real consolidado por programa, como os custos evoluem ao longo do tempo, qual o desvio percentual em relação ao orçamento e quais projetos estão em risco de estouro.
 
 A stack foi Python com Django no back-end, PostgreSQL como Data Warehouse, Vue.js com TypeScript no front-end, Docker para containerização e GitHub Actions para integração contínua. Todo o código entrou na `main` por Pull Request, com revisão da equipe.
 
@@ -545,7 +540,7 @@ A stack foi Python com Django no back-end, PostgreSQL como Data Warehouse, Vue.j
             Como camada de acompanhamento, usamos o <b>SonarQube</b> para centralizar as métricas de qualidade — cobertura, duplicidade e vulnerabilidades — sinalizando os pontos críticos que exigiam maior atenção em vez de deixá-los diluídos entre os Pull Requests.
         </p>
         <p>
-            Também participei do ramo de <b>Qualidade de Processo</b>, conduzido junto ao Scrum Master: dailies com registro em ata, weeklies às quintas-feiras para alinhamento com S.M. e P.O., e acompanhamento de burndown, board e métricas de tempo no Jira — consultadas também via API — para identificar bloqueios antes que virassem gargalos. Toda a documentação, incluindo as atas, ficou centralizada no Confluence.
+            Também participei do ramo de <b>Qualidade de Processo</b>, conduzido junto ao Scrum Master: dailies com registro em ata, weeklies às quintas-feiras para alinhamento com S.M. e P.O., e acompanhamento de burndown, board e métricas de tempo no Jira (consultadas também via API) para identificar bloqueios antes que virassem gargalos. Toda a documentação, incluindo as atas, ficou centralizada no Confluence.
         </p>
         <br>
         <div align="center">
@@ -557,69 +552,71 @@ A stack foi Python com Django no back-end, PostgreSQL como Data Warehouse, Vue.j
 
 #### <b>Hard Skills</b>
 
-- Engenharia de Dados e ETL: construção de pipeline de extração, transformação e carga.
+- **Engenharia de Dados e ETL** — `Avançado` · construção de pipeline de extração, transformação e carga.
 
-- Arquitetura Medalhão: organização do Data Warehouse em camadas bronze, silver e gold.
+- **Arquitetura Medalhão** — `Avançado` · organização do Data Warehouse em camadas bronze, silver e gold.
 
-- Data Warehouse e Modelagem Dimensional: modelagem para análise multidimensional de custos.
+- **Data Warehouse e Modelagem Dimensional** — `Avançado` · modelagem para análise multidimensional de custos.
 
-- Python: linguagem principal do back-end e do pipeline de dados.
+- **Python** — `Avançado` · linguagem principal do back-end e do pipeline de dados.
 
-- Django: criação de models e de endpoints REST.
+- **Django** — `Básico` · criação de models e de endpoints REST.
 
-- PostgreSQL e SQL Analítico: consultas de consolidação de custos e séries temporais.
+- **PostgreSQL e SQL** — `Avançado` · consultas de consolidação de custos e séries temporais.
 
-- Observabilidade de Pipeline: auditoria de execuções com registro de objetivo, início e duração.
+- **Observabilidade de Pipeline** — `Avançado` · auditoria de execuções com registro de objetivo, início e duração.
 
-- Testes de Qualidade de Dados: validação das camadas do Data Warehouse.
+- **Testes de Qualidade de Dados** — `Intermediário` · validação das camadas do Data Warehouse.
 
-- FastAPI: construção de API REST em Python para servir os dados de origem.
+- **FastAPI** — `Intermediário` · construção de API REST em Python para servir os dados de origem.
 
-- AWS S3: armazenamento de objetos em nuvem e acesso programático via boto3.
+- **AWS S3** — `Básico` · armazenamento de objetos em nuvem e acesso programático via boto3.
 
-- Parquet: formato colunar para armazenamento analítico.
+- **Pandas** — `Intermediário` · conversão e manipulação dos datasets na migração para o S3.
 
-- Pandas: conversão e manipulação dos datasets na migração para o S3.
+- **Integração via API** — `Avançado` · construção da fonte de dados e consumo dela no pipeline de ingestão.
 
-- Integração via API: construção da fonte de dados e consumo dela no pipeline de ingestão.
+- **Gestão de Credenciais** — `Intermediário` · segredos em variáveis de ambiente, fora do versionamento.
 
-- Gestão de Credenciais: segredos em variáveis de ambiente, fora do versionamento.
+- **Vue.js e TypeScript** — `Intermediário` · desenvolvimento das telas analíticas.
 
-- Vue.js e TypeScript: desenvolvimento das telas analíticas.
+- **Exportação de Relatórios** — `Intermediário` · geração de arquivos XLSX e CSV a partir dos dados do sistema.
 
-- Exportação de Relatórios: geração de arquivos XLSX e CSV a partir dos dados do sistema.
+- **Docker e GitHub Actions** — `Intermediário` · containerização e pipeline de CI com lint, testes, smoke test e teste de carga.
 
-- Docker e GitHub Actions: containerização e pipeline de CI com lint, testes, smoke test e teste de carga.
+- **Testes Automatizados** — `Intermediário` · testes unitários e de integração com relatório de cobertura validados no fluxo de CI.
 
-- Testes Automatizados: testes unitários e de integração com relatório de cobertura validados no fluxo de CI.
+- **SonarQube** — `Básico` · acompanhamento centralizado de cobertura, duplicidade e vulnerabilidades.
 
-- SonarQube: acompanhamento centralizado de cobertura, duplicidade e vulnerabilidades.
+- **Padronização de Código** — `Avançado` · formatação e lint com Black e Ruff.
 
-- Padronização de Código: formatação e lint com Black e Ruff.
-
-- Jira e Confluence: acompanhamento de burndown e métricas de tempo, inclusive via API, e documentação das cerimônias.
+- **Jira e Confluence** — `Avançado` · acompanhamento de burndown e métricas de tempo, inclusive via API, e documentação das cerimônias.
 
 #### <b>Soft Skills</b>
 
-- Rigor e rastreabilidade: postura de deixar todo processo auditável, essencial em um parceiro do setor de defesa.
+<details>
+    <summary><b>Iniciativa</b></summary><br>
+        <p>
+            Os dados da SIATT chegaram como um pacote de CSVs e o caminho previsto era lê-los direto do disco, o que deixaria de fora a ingestão a partir de uma fonte externa, com rede, autenticação e falha de resposta. Propus construir essa fonte e assumi o trabalho em paralelo às minhas outras tarefas: criei o repositório <code>sca-api</code>, migrei os CSVs para Parquet em um bucket S3 e disponibilizei uma API em FastAPI. O pipeline da equipe passou a ser desenvolvido e testado contra uma ingestão HTTP real.
+        </p>
+</details>
+<br>
 
-- Pensamento analítico: leitura crítica dos dados e das perguntas de negócio por trás de cada requisito.
+<details>
+    <summary><b>Rigor e rastreabilidade</b></summary><br>
+        <p>
+            Em uma execução do ETL um número saiu diferente do esperado e a equipe levou um bom tempo para descobrir em que etapa a divergência tinha surgido, porque não havia registro nenhum das execuções. Criei a tabela <code>audit.execution_logs</code>, com objetivo, início, duração e resultado de cada execução, implementei a auditoria nas camadas bronze e silver e criei o model <code>AuditLogExec</code> para levar esses dados a um dashboard. Falhas que antes só apareciam no relatório final passaram a ser vistas na origem.
+        </p>
+</details>
+<br>
 
-- Visão de negócio: tradução de perguntas de gestão de custos em modelo de dados e indicadores.
-
-- Colaboração em code review: escrita de descrições claras de PR e abertura a revisão dos pares.
-
-- Autonomia: condução de entregas do pipeline à interface sem supervisão constante.
-
-- Comunicação com parceiro de setor regulado: cuidado com contexto e sensibilidade da informação.
-
-- Atenção ao detalhe: identificação e correção de erros sutis, como colunas de timestamp e filtros de data.
-
-- Iniciativa: construção da fonte de dados em API em vez de ler os CSVs direto, para que o pipeline fosse desenvolvido e testado contra uma ingestão HTTP de verdade.
-
-- Zelo pela qualidade: definição e defesa de critérios objetivos de qualidade, sustentando o padrão do time ao longo de todas as sprints.
-
-- Melhoria contínua: leitura de métricas de processo para antecipar bloqueios antes que virassem gargalos.
+<details>
+    <summary><b>Zelo pela qualidade</b></summary><br>
+        <p>
+            Assumi o fluxo de Qualidade de Software do projeto e precisei sustentar uma decisão que a equipe recebeu com resistência: Code Review e CI aprovada antes de qualquer merge, pelo receio de que isso atrasasse as entregas. Em vez de cobrar o critério a cada sprint, desenhei o fluxo do refinamento da User Story até o fechamento da sprint e automatizei as verificações no GitHub Actions, com lint, testes unitários e de integração, smoke test, teste de carga e SonarQube acompanhando as métricas. Automatizado, o padrão virou parte do processo e se sustentou até o fim do semestre.
+        </p>
+</details>
+<br>
 
 ## 6º - Semestre 2026 - 2
 

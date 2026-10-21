@@ -266,6 +266,8 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
 **Equipe:** Steam Ducks &nbsp;·&nbsp; **Projeto:** Pontual &nbsp;·&nbsp; **Parceiro:** Altave <br>
 **Meu papel:** Desenvolvedor Front-end, com forte atuação na integração com a API &nbsp;·&nbsp; **Repositório:** [point-system](https://github.com/Steam-Ducks/point-system)
 
+> **Foco da minha atuação como Dev:** sem o chapéu de Scrum Master, este foi o semestre em que concentrei o tempo em código. Entreguei o espelho de ponto e o histórico de alterações em linha do tempo, os componentes de tabela e paginação reaproveitados em várias telas, a regra de jornada que atravessa a meia-noite e a integração do front-end com a API REST em Spring Boot.
+
 ### Descrição
 
 **Parceiro:** Altave — empresa brasileira de tecnologia especializada em monitoramento inteligente por análise de vídeo com inteligência artificial. Atua em agronegócio, energia, óleo e gás, portos, mineração e defesa, setores em que boa parte da operação de campo é executada por equipes de empresas terceiras.
@@ -354,6 +356,8 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
 
 **Equipe:** Steam Ducks &nbsp;·&nbsp; **Projeto:** Trafegou &nbsp;·&nbsp; **Parceiro:** Prefeitura de São José dos Campos <br>
 **Meu papel:** Desenvolvedor Full-Stack &nbsp;·&nbsp; **Repositório:** [traffic-monitoring-system](https://github.com/Steam-Ducks/traffic-monitoring-system)
+
+> **Foco da minha atuação como Dev:** atuei nas duas pontas do produto. No back-end, modelei e implementei os indicadores de tráfego, o nível geral ponderado e as regras de disparo dos alertas, aplicando Strategy Pattern para manter o cálculo extensível; no front-end, desenvolvi a lógica dos gráficos do dashboard e os indicadores de tendência.
 
 ### Descrição
 
@@ -457,6 +461,8 @@ O back-end foi construído em Java com Spring Boot e o front-end em Vue.js com T
 
 **Equipe:** Steam Ducks &nbsp;·&nbsp; **Projeto:** SCAR &nbsp;·&nbsp; **Parceiro:** SIATT <br>
 **Meu papel:** Desenvolvedor Full-Stack, com foco em Engenharia de Dados &nbsp;·&nbsp; **Repositórios:** [strategic-cost-analytics](https://github.com/Steam-Ducks/strategic-cost-analytics) e [sca-api](https://github.com/Steam-Ducks/sca-api)
+
+> **Foco da minha atuação como Dev:** construí sozinho a fonte de dados do projeto (`sca-api`, com FastAPI e AWS S3) e, do outro lado do contrato, a extração para a camada bronze do Data Warehouse, a auditoria do ETL, a tabela gold de evolução de custos com o endpoint que a expõe e a exportação de relatórios no front-end. A atuação em qualidade e CI veio somada a essas entregas de código, não no lugar delas.
 
 ### Descrição
 

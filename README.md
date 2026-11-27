@@ -56,7 +56,7 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
 | 3º · 2025-1 | Steam Ducks | Pontual | Altave | Dev Front-end e Integração | Vue.js, Java/Spring Boot, Supabase | [🔗](https://github.com/Steam-Ducks/point-system) |
 | 4º · 2025-2 | Steam Ducks | Trafegou | Prefeitura de SJC | Dev Full-Stack | Java/Spring Boot, Vue.js, TypeScript, Docker | [🔗](https://github.com/Steam-Ducks/traffic-monitoring-system) |
 | 5º · 2026-1 | Steam Ducks | SCAR | SIATT | Dev Full-Stack (foco em Dados) | Python/Django, FastAPI, PostgreSQL, AWS S3, Vue.js, Docker | [🔗](https://github.com/Steam-Ducks/strategic-cost-analytics) [🔗](https://github.com/Steam-Ducks/sca-api) |
-| 6º · 2026-2 | Steam Ducks | Akpedia | Akaer | — | — | — |
+| 6º · 2026-2 | Steam Ducks | Akpedia | Akaer | Scrum Master e Arquitetura | Java/Spring Boot, Python/FastAPI, Vue.js, PostgreSQL + pgvector, Redis, Keycloak, Ollama, Docker | [🔗](https://github.com/Steam-Ducks/akpedia) |
 
 ## 1º - Semestre 2024 - 1
 
@@ -626,4 +626,225 @@ A stack foi Python com Django no back-end, PostgreSQL como Data Warehouse, Vue.j
 
 ## 6º - Semestre 2026 - 2
 
-> Em andamento.
+<div align="center">
+<img src="assets/akpedia-chat-rag.png" alt="Chat com IA do Akpedia respondendo com base nos documentos e citando a fonte" width="700">
+</div>
+<br>
+
+**Equipe:** Steam Ducks &nbsp;·&nbsp; **Projeto:** Akpedia &nbsp;·&nbsp; **Parceiro:** Akaer <br>
+**Meu papel:** Scrum Master &nbsp;·&nbsp; **Repositórios:** [akpedia](https://github.com/Steam-Ducks/akpedia) (parent) · [akpedia-server](https://github.com/Steam-Ducks/akpedia-server) · [akpedia-ml](https://github.com/Steam-Ducks/akpedia-ml) · [akpedia-client](https://github.com/Steam-Ducks/akpedia-client)
+
+> **Foco da minha atuação:** conduzi o Scrum e fui o responsável pelas decisões de arquitetura e pela escolha das tecnologias do projeto: o desenho do RAG e a divisão de responsabilidades entre back-end e serviço de ML, o papel do Redis como fila de indexação, a modelagem do banco de dados (incluindo a camada vetorial e o modelo de acesso por setor) e a definição do chatbot com LLM local. Foi um trabalho de desenho e de decisão, não de implementação: a construção ficou com os desenvolvedores, e o meu papel foi definir as fronteiras entre os serviços, sustentar o porquê de cada escolha e revisar o que entrava.
+
+### Descrição
+
+**Parceiro:** Akaer: empresa brasileira de engenharia aeronáutica, fornecedora de projetos estruturais e de sistemas para a indústria aeroespacial e de defesa. É um setor normativo, em que a documentação técnica (diretrizes de aeronavegabilidade, manuais, documentos regulatórios e de qualidade) é parte do produto e precisa ser localizada com precisão e tratada com controle de acesso.
+
+**Problema:** a documentação técnica da Akaer está dispersa em arquivos PDF, DOCX e PPTX, sem classificação consistente e sem um mecanismo de busca que entenda o conteúdo. Encontrar a resposta de uma pergunta técnica, como por exemplo: "quais são as recomendações para voo em região montanhosa?", significava saber de antemão em qual documento procurar. Além disso, nem todo documento pode ser visto por qualquer setor, o que impede simplesmente abrir uma busca única para a empresa inteira.
+
+**Solução:** o Akpedia é uma enciclopédia inteligente de documentos técnicos. O sistema recebe o documento, converte para PDF, extrai o texto, divide em trechos, gera *embeddings* e os armazena em um banco vetorial; a partir daí oferece dois modos de consulta sobre a mesma base: **busca semântica**, que devolve os documentos ranqueados por similaridade, e **chat com IA (RAG)**, que responde em linguagem natural citando os documentos usados. Toda consulta respeita o nível de acesso do setor do usuário, e nenhum documento entra na base sem passar por **curadoria humana**.
+
+A stack foi Vue 3 com TypeScript e Pinia no front-end, Java 17 com Spring Boot no back-end, Python 3.12 com FastAPI no serviço de ML, PostgreSQL 16 com a extensão pgvector como banco relacional e vetorial, Redis 7 Streams como fila de indexação, Keycloak para autenticação e autorização, Gotenberg para conversão de documentos, Ollama com o modelo Qwen 2.5 3B Instruct como LLM local, nginx como entrada única e Docker com Dev Container para o ambiente de desenvolvimento. O projeto foi organizado em quatro repositórios (um *parent* com submódulos e três de produto), com Jira e Confluence na gestão e GitHub Actions na integração contínua (CI).
+
+<div align="center">
+<img src="assets/akpedia-arquitetura.png" alt="Arquitetura base do Akpedia: client Vue, server Spring Boot, serviço de ML em Python e banco PostgreSQL com PGVector" width="820">
+</div>
+<br>
+
+### Contribuições Individuais
+
+<details>
+    <summary><b>Arquitetura da solução e divisão de responsabilidades entre os serviços</b></summary><br>
+        <p>
+            A primeira decisão do projeto foi a forma: <b>três serviços independentes</b> (client, server e ML), cada um no seu repositório, agregados por um repositório <i>parent</i> com submódulos, Dev Container e uma CLI própria para subir o ambiente. Isso permitiu que cada parte tivesse o seu próprio CI e o seu próprio ciclo de Pull Request, sem que ninguém precisasse instalar Java, Node e Python na máquina para rodar o projeto.
+        </p>
+        <p>
+            A decisão mais consequente dessa etapa foi definir que o <b>serviço de ML é <i>stateless</i></b>: ele recebe conteúdo e devolve o resultado do processamento, e <b>não acessa o banco</b>. O back-end é o único dono do banco de dados, e com isso concentra também as regras de acesso. Houve uma proposta inicial de dar ao serviço de ML uma conexão direta ao banco, que foi declinada: dois donos do mesmo schema significam duas fontes de verdade sobre a estrutura dos dados e, pior, dois lugares onde a regra de "quem pode ver o quê" precisaria ser mantida em sincronia. Na arquitetura final do sistema, todo o controle de acesso ficou em um único serviço.
+        </p>
+        <p>
+            Também definimos uma <b>entrada única</b> para a aplicação, com um proxy reverso à frente dos serviços: front-end, API e login passaram a ser servidos sob o mesmo endereço. A alternativa era cada serviço na sua porta, o que vinha nos custando uma sequência de problemas de CORS e de cookie entre origens, e que, mais adiante, complicaria a integração com o provedor de identidade.
+        </p>
+</details>
+<br>
+
+<details>
+    <summary><b>Modelagem do banco de dados: relacional, vetorial e modelo de acesso</b></summary><br>
+        <p>
+            Revisei e fechei o modelo de dados do projeto a partir do DBML inicial, e as correções que apliquei definiram o schema que durou até o fim do semestre. As principais:
+        </p>
+        <p>
+            <b>Separação entre o documento e o arquivo.</b> O binário saiu da tabela de documentos e foi para uma tabela própria, em relação um para um, para que listar documentos não carregasse o arquivo inteiro junto, que é o caso de uso mais frequente do sistema e não precisa necessariamente do conteúdo.
+        </p>
+        <p>
+            <b>Estados explícitos em vez de texto livre.</b> O ciclo de vida do documento (rascunho, pendente de aprovação, aprovado, recusado, arquivado) e o estado do processamento viraram domínios fechados, validados pelo próprio banco.
+        </p>
+        <p>
+            <b>Política de exclusão decidida relação a relação.</b> Apagar um usuário não pode apagar a trilha de auditoria dele, então ali o vínculo é apenas desfeito; categoria e autor são protegidos contra remoção enquanto houver documento apontando para eles; e os dados derivados, como os vetores de um documento, somem junto com ele.
+        </p>
+        <p>
+            <b>Um banco só, com dois papéis.</b> Em vez de subir um banco vetorial dedicado ao lado do relacional, adotamos o PostgreSQL com a extensão <b>pgvector</b>, deixando o mesmo SGBD atender à carga transacional e à busca por similaridade. Optamos por isolar os vetores em uma tabela própria, mantendo a centralização. O que a centralização agregou foi justamente o controle de acesso: o filtro por setor e a busca por similaridade acontecem na mesma consulta, e não em dois sistemas que precisariam concordar entre si.
+        </p>
+        <p>
+            <b>Camada vetorial.</b> Os embeddings ficam em tabela própria, como dito anteriormente, com um índice de busca aproximada por similaridade de cosseno. Cada vetor guarda o registro de qual modelo o gerou, e a busca leva isso em conta, assim, uma troca futura do modelo de embedding não mistura vetores de espaços diferentes.
+        </p>
+        <p>
+            <b>Modelo de acesso.</b> A cadeia vai do usuário ao setor, do setor às categorias de documento que ele enxerga e da categoria às permissões. Toda permissão é relativa a uma categoria, por desenho: não existe um papel que veja tudo por omissão. Quando o escopo da Sprint 3 pediu "rótulos por departamento", a estrutura <b>já existia</b> desde a modelagem inicial e estava apenas vazia.
+        </p>
+        <p>
+            Ao longo do semestre o schema evoluiu em <b>17 migrations versionadas</b>, e estabelecemos a regra de que a estrutura do banco só pode mudar por migration. Isso mantém o banco auditável e igual em qualquer ambiente.
+        </p>
+        <br>
+        <div align="center">
+        <img src="assets/akpedia-permissoes.png" alt="Tela de permissões por setor do Akpedia: matriz de setores por categorias de documento" width="700">
+        </div>
+</details>
+<br>
+
+<details>
+    <summary><b>Arquitetura do RAG: onde fica o retrieval e onde fica a geração</b></summary><br>
+        <p>
+            A pergunta central de arquitetura do projeto no início foi qual serviço orquestra o RAG. Entre as opções discutimos: o serviço de ML faria tudo (embedding da pergunta, busca e chamada ao LLM) ou o back-end orquestraria e o ML apenas geraria o texto. Decidimos pela segunda.
+        </p>
+        <p>
+            O motivo é, sobretudo, de segurança: o <b>filtro de categoria por setor é aplicado na própria consulta de recuperação</b>, antes de qualquer coisa chegar ao modelo. Um trecho de uma categoria que o usuário não pode ver <b>nunca</b> entra no prompt, não existe o caminho em que o modelo "decide" não citar algo que ele recebeu. Como o back-end já era o dono do pgvector e das permissões, manter o retrieval nele fecha esse furo por construção.
+        </p>
+        <p>
+            O fluxo ficou: o back-end pede ao ML o embedding da pergunta, busca os trechos mais próximos já filtrados por setor, aplica um corte de similaridade e envia pergunta e trechos ao ML, que monta o prompt e chama o LLM. Na volta, o back-end descarta qualquer fonte citada que não estava entre os trechos enviados, para não aceitar um documento alucinado pelo modelo. Se nenhum trecho passa do corte, o sistema responde que não encontrou a informação e <b>nem chega a chamar o LLM</b>.
+        </p>
+        <p>
+            As calibragens do pipeline também foram decididas nessa frente, cada uma com um porquê: o tamanho do trecho e a sobreposição entre trechos, para não cortar uma informação ao meio na fronteira; a escolha de um modelo de embedding <b>multilíngue</b>, porque a base tem documentos em português e em inglês e a pergunta pode vir em qualquer um dos dois; e a nota de corte de similaridade, que define quando o sistema prefere dizer "não encontrei" a responder com um trecho pouco relacionado. Em um sistema de consulta técnica, responder errado custa mais do que não responder.
+        </p>
+        <br>
+        <div align="center">
+        <img src="assets/akpedia-fluxo-busca.png" alt="Fluxo de pesquisa por documentos no Akpedia" width="820">
+        </div>
+</details>
+<br>
+
+<details>
+    <summary><b>Redis Streams como fila de indexação e a separação entre upload e processamento</b></summary><br>
+        <p>
+            Gerar embedding de um documento é caro: a indexação de um PDF de 25 chunks levou cerca de <b>21 segundos</b>, dos quais 18 apenas na geração dos vetores. Deixar isso dentro da requisição de upload significaria um usuário esperando com a tela travada e um <i>timeout</i> a cada documento grande. O desenho que definimos separa os dois tempos: o <b>upload é síncrono e rápido</b> (converte, salva e devolve), e a <b>indexação é assíncrona</b>, disparada só depois da aprovação do documento.
+        </p>
+        <p>
+            Entre o back-end e o serviço de ML entrou o <b>Redis Streams</b> como fila de trabalho. Escolhemos o Stream pelas garantias que ele dá por padrão: a mensagem fica marcada como "em processamento" enquanto alguém trabalha nela, pode ser recuperada se quem a pegou morrer no meio do caminho, e precisa de uma confirmação explícita para sair da fila. Também definimos um limite de tentativas, para que um documento problemático não fique girando para sempre e sim seja reportado como falha.
+        </p>
+        <p>
+            O ponto que considero mais importante desse desenho é <b>quem tem o direito de dizer que o trabalho terminou</b>. Definimos que quem publica na fila e quem confirma a conclusão é o mesmo serviço, o back-end, e só depois de o resultado estar gravado no banco, nunca o serviço que fez o processamento. Assim, se o processamento cair no meio, a mensagem continua pendente e volta a ser executada; não existe a janela em que a fila considera o documento indexado e o banco não tem o resultado. Para o caminho inverso, a aprovação gravada que não chega à fila, o próprio registro do documento guarda se já foi enfileirado, e uma rotina periódica reenvia o que ficou para trás. São duas falhas diferentes, e cada uma precisava do seu próprio mecanismo.
+        </p>
+        <br>
+        <div align="center">
+        <img src="assets/akpedia-fluxo-indexacao.png" alt="Fluxo de upload, aprovação e indexação de documentos com fila no Redis" width="900">
+        </div>
+</details>
+<br>
+
+<details>
+    <summary><b>Chatbot com LLM local: escolha do modelo, do runtime e do contrato</b></summary><br>
+        <p>
+            Dado que a premissa do projeto é que <b>documento técnico da Akaer não sai da máquina</b>, e mandar trechos de documentação de engenharia para uma API externa contraria isso independentemente do contrato de quem está do outro lado, definimos um LLM rodando localmente, com <b>Ollama</b> como runtime e <b>Qwen 2.5 3B Instruct</b> como modelo.
+        </p>
+        <p>
+            Os critérios do modelo foram: rodar sem placa de vídeo dedicada, dentro da memória das máquinas do time, escrever bem em português e ter licença aberta. Em contrapartida, um modelo pequeno erra mais, o que reforçou a decisão de que ele só responde a partir de trechos recuperados, nunca do próprio conhecimento. Prezamos também para que o modelo fosse <b>trocável por configuração</b>, sem mudança de código, para que a escolha pudesse ser revista sem custo, e que o serviço do LLM ficasse acessível apenas pela rede interna da aplicação.
+        </p>
+        <p>
+            Na forma de integrar, optamos pela interface nativa do Ollama em vez da camada de compatibilidade mais conhecida, porque só ela permite controlar explicitamente o <b>tamanho da janela de contexto</b>. Sem esse controle, um conteúdo maior que o padrão é cortado silenciosamentee no começo e ele passa a responder sem as instruções, sem erro nenhum para avisar. É uma falha que não aparece em teste e só se manifesta como resposta estranha em produção. Também ficou definido que indisponibilidade do modelo vira um aviso explícito na interface, em vez de resposta vazia, e que o registro de log guarda apenas métricas de uso, nunca o conteúdo da pergunta nem o do documento.
+        </p>
+        <p>
+            Do lado do prompt, o sistema é instruído a responder <b>somente</b> com base nos trechos recebidos, a citar a fonte de cada item e a declarar explicitamente quando a resposta não está nos documentos.
+        </p>
+</details>
+<br>
+
+<details>
+    <summary><b>Curadoria humana antes da indexação</b></summary><br>
+        <p>
+            Uma decisão de produto com impacto direto no modelo de dados: documento enviado <b>não entra na base de busca</b>. Ele é persistido como pendente, aparece em uma fila de revisão, e só a aprovação de um revisor dispara a indexação. A busca e o chat consultam exclusivamente documentos aprovados e com processamento concluído.
+        </p>
+        <p>
+            O que isso agrega ao projeto: a base vetorial não acumula documento desatualizado, duplicado ou mal classificado, e o revisor ainda corrige título, descrição e categoria sugeridos automaticamente pelo sistema antes de o documento virar fonte de resposta do chat.
+        </p>
+        <br>
+        <div align="center">
+        <img src="assets/akpedia-curadoria.png" alt="Tela de revisão do Akpedia com título, descrição e categoria sugeridos e as ações de aprovar ou rejeitar" width="700">
+        </div>
+</details>
+<br>
+
+<details>
+    <summary><b>Scrum Master: condução do time e planejamento das sprints</b></summary><br>
+        <p>
+            Conduzi as cerimônias do time ao longo das três sprints, kick-off em agosto e sprints de três semanas entre setembro e novembro, com acompanhamento de board, burndown e impedimentos no <b>Jira</b> e documentação no <b>Confluence</b>. A equipe foi composta por uma P.O., um Scrum Master e três desenvolvedores.
+        </p>
+        <p>
+            O trabalho de planejamento mais denso foi o da Sprint 3, o escopo de acesso seguro e personalizado por setor. Partimos de uma lista de 46 sugestões de tarefa e a reduzimos, em iterações com o time, a <b>26 tasks estimadas em 184 horas</b>, distribuídas entre back-end, front-end, IA e documentação, com dependências explícitas e um Gantt.
+        </p>
+        <p>
+            Também defini as convenções que sustentaram o fluxo de contribuição: padrão de nomeação de branch e de commit verificado automaticamente, revisão obrigatória por outro membro antes de qualquer merge e uma esteira de integração contínua por repositório, com os testes rodando contra banco e fila de verdade em vez de simulações. Acompanhei as revisões das três frentes ao longo do semestre.
+        </p>
+        <br>
+        <div align="center">
+        <img src="assets/akpedia-busca-semantica.png" alt="Busca semântica do Akpedia com o documento aberto no visualizador" width="700">
+        </div>
+</details>
+
+### Aprendizados
+
+#### <b>Hard Skills</b>
+
+- **Arquitetura de Software** — `Intermediário` · definição de fronteiras entre serviços, contratos de comunicação e propriedade dos dados.
+
+- **Arquitetura de RAG** — `Intermediário` · desenho do pipeline, da recuperação filtrada por permissão à validação das fontes citadas.
+
+- **Modelagem de Dados** — `Avançado` · modelo relacional, ciclo de vida das entidades, políticas de exclusão e modelo de acesso por setor.
+
+- **Banco de Dados Vetorial** — `Intermediário` · desenho da camada de embeddings, índice de similaridade e convivência com a carga transacional.
+
+- **PostgreSQL** — `Avançado` · escolha do SGBD para os dois papéis, relacional e vetorial, e as implicações disso.
+
+- **Versionamento de Schema** — `Avançado` · evolução do banco por migrations versionadas como única via de mudança.
+
+- **Mensageria e Filas (Redis Streams)** — `Intermediário` · escolha da fila pelas garantias de entrega, reprocessamento e limite de tentativas.
+
+- **Processamento Assíncrono** — `Intermediário` · separação entre a operação síncrona do usuário e o trabalho pesado em segundo plano, com consistência entre fila e banco.
+
+- **Seleção de Tecnologia** — `Avançado` · comparação de alternativas por risco, custo de operação e aderência ao problema, e não por familiaridade.
+
+- **LLM Local (Ollama + Qwen 2.5)** — `Intermediário` · critérios de escolha de runtime e modelo, limites de um modelo pequeno e integração isolada da rede externa.
+
+- **Embeddings e Busca Semântica** — `Intermediário` · modelo multilíngue, estratégia de divisão do texto e calibragem da nota de corte.
+
+- **Java com Spring Boot e Python com FastAPI** — `Básico` · leitura e revisão do código das duas frentes para sustentar as decisões de arquitetura.
+
+- **Docker e Dev Container** — `Intermediário` · ambiente reprodutível com múltiplos serviços, com ferramentas e versões fixadas para todo o time.
+
+- **Integração Contínua** — `Intermediário` · definição da esteira de verificação e dos critérios para um código entrar na base.
+
+- **Git com Submódulos** — `Intermediário` · organização multi-repo com repositório agregador e convenções de branch e commit.
+
+- **Jira e Confluence** — `Avançado` · planejamento, estimativa, acompanhamento de burndown e documentação das cerimônias e das decisões.
+
+#### <b>Soft Skills</b>
+
+<details>
+    <summary><b>Antecipação de risco</b></summary><br>
+        <p>
+            Boa parte do que desenhei nesse semestre existe por causa de falhas que ainda não tinham acontecido: o worker que morre no meio da indexação, a aprovação que é gravada mas não chega à fila, o prompt truncado em silêncio que faz o modelo responder sem as regras, o trecho de uma categoria restrita que chegaria ao LLM se o filtro fosse aplicado depois.
+        </p>
+</details>
+<br>
+
+<details>
+    <summary><b>Tradução entre negócio e arquitetura</b></summary><br>
+        <p>
+            O planejamento da Sprint 3 chegou como um guia com 46 sugestões de tarefa e uma stack sugerida que não era a nossa. Em vez de executar o guia, confrontei cada item com o código que já existia e com o que o parceiro realmente precisava, e reduzi o escopo a 26 tarefas estimadas em 184 horas. O ganho não foi cortar trabalho: foi descobrir que a matriz de permissões já estava modelada, que o banco não precisava ser trocado e que a autenticação não precisava ser escrita, o que liberou o time para entregar o chat e o controle de acesso na mesma sprint.
+        </p>
+</details>
+<br>
+
+<details>
+    <summary><b>Responsabilidade sobre dado sensível</b></summary><br>
+        <p>
+            Trabalhar com documentação técnica de uma empresa de engenharia aeronáutica impõe um limite que não é negociável por conveniência de implementação. Sustentei esse limite nas duas pontas: o conteúdo dos documentos não sai da infraestrutura do projeto, o que levou ao LLM local em um container sem porta publicada; e o acesso é verificado na origem da consulta, não na apresentação do resultado. Em um sistema que responde em linguagem natural, confiar que o modelo vai omitir o que não deveria ver é uma garantia que não existe.
+        </p>
+</details>

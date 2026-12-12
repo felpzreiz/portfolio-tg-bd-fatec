@@ -41,7 +41,7 @@
 
 ## Introdução 
 
-Atualmente, estou no último semestre de Tecnologia em Banco de Dados pela FATEC São José dos Campos Prof. Jessen Vidal. Escolhi o curso de Banco de Dados pela grade de disciplinas que mesclam administração de Banco de Dados e desenvolvimento de Software, além da abordagem prática durante o curso.
+Atualmente, estou no último semestre de Tecnologia em Banco de Dados pela FATEC São José dos Campos Prof. Jessen Vidal. Escolhi o curso de Banco de Dados pela grade que mescla administração de banco de dados e desenvolvimento de software, além da abordagem prática durante o curso.
 
 Durante a graduação, desenvolvi conhecimentos em bancos de dados, engenharia de software e desenvolvimento de aplicações, além de experiência prática com projetos reais utilizando Scrum. 
 
@@ -266,7 +266,7 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
 **Equipe:** Steam Ducks &nbsp;·&nbsp; **Projeto:** Pontual &nbsp;·&nbsp; **Parceiro:** Altave <br>
 **Meu papel:** Desenvolvedor Front-end, com forte atuação na integração com a API &nbsp;·&nbsp; **Repositório:** [point-system](https://github.com/Steam-Ducks/point-system)
 
-> **Foco da minha atuação como Dev:** sem o chapéu de Scrum Master, este foi o semestre em que concentrei o tempo em código. Entreguei o espelho de ponto e o histórico de alterações em linha do tempo, os componentes de tabela e paginação reaproveitados em várias telas, a regra de jornada que atravessa a meia-noite e a integração do front-end com a API REST em Spring Boot.
+> **Foco da minha atuação como Dev:** sem o papel de Scrum Master, este foi o semestre em que concentrei o tempo em código. Entreguei o espelho de ponto e o histórico de alterações em linha do tempo, os componentes de tabela e paginação reaproveitados em várias telas, a regra de jornada que atravessa a meia-noite e a integração do front-end com a API REST em Spring Boot.
 
 ### Descrição
 
@@ -297,7 +297,7 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
 <details>
     <summary><b>Componentes de tabela e paginação</b></summary><br>
         <p>
-            Implementei a paginação e customizei os componentes de DataTables usados nas listagens do sistema, adequando o comportamento padrão da biblioteca à identidade visual e às necessidades de navegação do produto. Esses componentes se tornaram base para várias telas da aplicação.
+            Implementei a paginação e personalizei os componentes de DataTables usados nas listagens do sistema, adequando o comportamento padrão da biblioteca à identidade visual e às necessidades de navegação do produto. Esses componentes se tornaram base para várias telas da aplicação.
         </p>
 </details>
 <br>
@@ -398,7 +398,7 @@ O back-end foi construído em Java com Spring Boot e o front-end em Vue.js com T
 <details>
     <summary><b>Sistema de alertas</b></summary><br>
         <p>
-            Implementei as verificações de nível que determinam o disparo dos alertas automáticos, garantindo que uma região só gere notificação quando efetivamente atinge um patamar crítico — evitando tanto alertas perdidos quanto ruído por disparos indevidos.
+            Implementei as verificações de nível que determinam o disparo dos alertas automáticos, garantindo que uma região só gere notificação quando efetivamente atinge um patamar crítico — evitando tanto alertas perdidos quanto disparos indevidos.
         </p>
 </details>
 <br>
@@ -406,7 +406,7 @@ O back-end foi construído em Java com Spring Boot e o front-end em Vue.js com T
 <details>
     <summary><b>Dashboard e visualização de dados</b></summary><br>
         <p>
-            No front-end, fiz a conexão entre back-end e interface e desenvolvi a lógica dos gráficos do dashboard: velocidade média semanal, velocidade por hora e taxa de conformidade. Na sprint final, construí os utilitários de tendência e o indicador que mostra se cada métrica está melhorando ou piorando em relação ao período anterior: funcionalidade que responde diretamente à necessidade do gestor de saber se as ações tomadas surtiram efeito.
+            No front-end, fiz a conexão entre back-end e interface e desenvolvi a lógica dos gráficos do dashboard: velocidade média semanal, velocidade por hora e taxa de conformidade. Na sprint final, construí os utilitários de tendência e um indicador ao lado de cada gráfico. O indicador mostra se cada métrica está melhorando ou piorando em relação ao período anterior. A funcionalidade responde à necessidade do gestor de saber se as ações tomadas surtiram efeito.
         </p>
 </details>
 
@@ -462,7 +462,7 @@ O back-end foi construído em Java com Spring Boot e o front-end em Vue.js com T
 **Equipe:** Steam Ducks &nbsp;·&nbsp; **Projeto:** SCAR &nbsp;·&nbsp; **Parceiro:** SIATT <br>
 **Meu papel:** Desenvolvedor Full-Stack, com foco em Engenharia de Dados &nbsp;·&nbsp; **Repositórios:** [strategic-cost-analytics](https://github.com/Steam-Ducks/strategic-cost-analytics) e [sca-api](https://github.com/Steam-Ducks/sca-api)
 
-> **Foco da minha atuação como Dev:** construí sozinho a fonte de dados do projeto (`sca-api`, com FastAPI e AWS S3) e, do outro lado do contrato, a extração para a camada bronze do Data Warehouse, a auditoria do ETL, a tabela gold de evolução de custos com o endpoint que a expõe e a exportação de relatórios no front-end. A atuação em qualidade e CI veio somada a essas entregas de código, não no lugar delas.
+> **Foco da minha atuação como Dev:** construí sozinho a fonte de dados do projeto (`sca-api`, com FastAPI e AWS S3). Do outro lado do contrato, construí a extração para a camada bronze do Data Warehouse, a auditoria do ETL, a tabela gold de evolução de custos com o endpoint que a expõe e a exportação de relatórios no front-end. A atuação em qualidade e CI somou-se a essas entregas de código, sem substituí-las.
 
 ### Descrição
 
@@ -470,7 +470,7 @@ O back-end foi construído em Java com Spring Boot e o front-end em Vue.js com T
 
 **Problema:** Os dados de custo dos programas estratégicos da SIATT estavam espalhados entre materiais, horas técnicas, projetos e orçamento, em fontes separadas. Sem uma base consolidada, responder a perguntas básicas de gestão — quanto este projeto já consumiu em materiais, qual o desvio em relação ao orçado, quais projetos estão em risco de estouro — exigia trabalho manual de consolidação, e a resposta chegava tarde demais para mudar a decisão.
 
-**Solução.** O SCAR (Sistema de Controle e Acompanhamento de Recursos) é um Data Warehouse com uma plataforma analítica sobre ele. A solução consolida dados de materiais, horas técnicas, projetos, programas e indicadores orçamentários, permitindo análise multidimensional por tempo, programa, projeto, material, colaborador e status financeiro. O sistema responde a perguntas como: quanto cada projeto gastou em materiais, qual o custo real consolidado por programa, como os custos evoluem ao longo do tempo, qual o desvio percentual em relação ao orçamento e quais projetos estão em risco de estouro.
+**Solução:** O SCAR (Sistema de Controle e Acompanhamento de Recursos) é um Data Warehouse com uma plataforma analítica sobre ele. A solução consolida dados de materiais, horas técnicas, projetos, programas e indicadores orçamentários, permitindo análise multidimensional por tempo, programa, projeto, material, colaborador e status financeiro. O sistema responde a perguntas como: quanto cada projeto gastou em materiais, qual o custo real consolidado por programa, como os custos evoluem ao longo do tempo, qual o desvio percentual em relação ao orçamento e quais projetos estão em risco de estouro.
 
 A stack foi Python com Django no back-end, PostgreSQL como Data Warehouse, Vue.js com TypeScript no front-end, Docker para containerização e GitHub Actions para integração contínua. Todo o código entrou na `main` por Pull Request, com revisão da equipe.
 
@@ -611,7 +611,7 @@ A stack foi Python com Django no back-end, PostgreSQL como Data Warehouse, Vue.j
 <details>
     <summary><b>Rigor e rastreabilidade</b></summary><br>
         <p>
-            Em uma execução do ETL um número saiu diferente do esperado e a equipe levou um bom tempo para descobrir em que etapa a divergência tinha surgido, porque não havia registro nenhum das execuções. Criei a tabela <code>audit.execution_logs</code>, com objetivo, início, duração e resultado de cada execução, implementei a auditoria nas camadas bronze e silver e criei o model <code>AuditLogExec</code> para levar esses dados a um dashboard. Falhas que antes só apareciam no relatório final passaram a ser vistas na origem.
+            Em uma execução do ETL, um número saiu diferente do esperado. A equipe levou um bom tempo para descobrir em que etapa a divergência tinha surgido, porque não havia registro nenhum das execuções. Criei a tabela <code>audit.execution_logs</code>, com objetivo, início, duração e resultado de cada execução, implementei a auditoria nas camadas bronze e silver e criei o model <code>AuditLogExec</code> para levar esses dados a um dashboard. Falhas que antes só apareciam no relatório final passaram a ser vistas na origem.
         </p>
 </details>
 <br>
@@ -634,17 +634,17 @@ A stack foi Python com Django no back-end, PostgreSQL como Data Warehouse, Vue.j
 **Equipe:** Steam Ducks &nbsp;·&nbsp; **Projeto:** Akpedia &nbsp;·&nbsp; **Parceiro:** Akaer <br>
 **Meu papel:** Scrum Master &nbsp;·&nbsp; **Repositórios:** [akpedia](https://github.com/Steam-Ducks/akpedia) (parent) · [akpedia-server](https://github.com/Steam-Ducks/akpedia-server) · [akpedia-ml](https://github.com/Steam-Ducks/akpedia-ml) · [akpedia-client](https://github.com/Steam-Ducks/akpedia-client)
 
-> **Foco da minha atuação:** conduzi o Scrum e fui o responsável pelas decisões de arquitetura e pela escolha das tecnologias do projeto: o desenho do RAG e a divisão de responsabilidades entre back-end e serviço de ML, o papel do Redis como fila de indexação, a modelagem do banco de dados (incluindo a camada vetorial e o modelo de acesso por setor) e a definição do chatbot com LLM local. Foi um trabalho de desenho e de decisão, não de implementação: a construção ficou com os desenvolvedores, e o meu papel foi definir as fronteiras entre os serviços, sustentar o porquê de cada escolha e revisar o que entrava.
+> **Foco da minha atuação:** conduzi o Scrum e fui o responsável pelas decisões de arquitetura e pela escolha das tecnologias do projeto. Isso incluiu o desenho do RAG e a divisão de responsabilidades entre back-end e serviço de ML, o papel do Redis como fila de indexação, a modelagem do banco de dados (incluindo a camada vetorial e o modelo de acesso por setor) e a definição do chatbot com LLM local. Foi um trabalho de desenho e de decisão, não de implementação: a construção ficou com os desenvolvedores, e o meu papel foi definir as fronteiras entre os serviços, sustentar o porquê de cada escolha e revisar o que entrava.
 
 ### Descrição
 
-**Parceiro:** Akaer: empresa brasileira de engenharia aeronáutica, fornecedora de projetos estruturais e de sistemas para a indústria aeroespacial e de defesa. É um setor normativo, em que a documentação técnica (diretrizes de aeronavegabilidade, manuais, documentos regulatórios e de qualidade) é parte do produto e precisa ser localizada com precisão e tratada com controle de acesso.
+**Parceiro:** Akaer — empresa brasileira de engenharia aeronáutica, fornecedora de projetos estruturais e de sistemas para a indústria aeroespacial e de defesa. É um setor normativo, em que a documentação técnica (diretrizes de aeronavegabilidade, manuais, documentos regulatórios e de qualidade) é parte do produto e precisa ser localizada com precisão e tratada com controle de acesso.
 
-**Problema:** a documentação técnica da Akaer está dispersa em arquivos PDF, DOCX e PPTX, sem classificação consistente e sem um mecanismo de busca que entenda o conteúdo. Encontrar a resposta de uma pergunta técnica, como por exemplo: "quais são as recomendações para voo em região montanhosa?", significava saber de antemão em qual documento procurar. Além disso, nem todo documento pode ser visto por qualquer setor, o que impede simplesmente abrir uma busca única para a empresa inteira.
+**Problema:** A documentação técnica da Akaer está dispersa em arquivos PDF, DOCX e PPTX, sem classificação consistente e sem um mecanismo de busca que entenda o conteúdo. Encontrar a resposta de uma pergunta técnica, como, por exemplo, "quais são as recomendações para voo em região montanhosa?", significava saber de antemão em qual documento procurar. Além disso, nem todo documento pode ser visto por qualquer setor, o que impede simplesmente abrir uma busca única para a empresa inteira.
 
-**Solução:** o Akpedia é uma enciclopédia inteligente de documentos técnicos. O sistema recebe o documento, converte para PDF, extrai o texto, divide em trechos, gera *embeddings* e os armazena em um banco vetorial; a partir daí oferece dois modos de consulta sobre a mesma base: **busca semântica**, que devolve os documentos ranqueados por similaridade, e **chat com IA (RAG)**, que responde em linguagem natural citando os documentos usados. Toda consulta respeita o nível de acesso do setor do usuário, e nenhum documento entra na base sem passar por **curadoria humana**.
+**Solução:** O Akpedia é uma enciclopédia inteligente de documentos técnicos. O sistema recebe o documento, converte para PDF, extrai o texto, divide em trechos, gera *embeddings* e os armazena em um banco vetorial; a partir daí oferece dois modos de consulta sobre a mesma base: **busca semântica**, que devolve os documentos ranqueados por similaridade, e **chat com IA (RAG)**, que responde em linguagem natural citando os documentos usados. Toda consulta respeita o nível de acesso do setor do usuário, e nenhum documento entra na base sem passar por **curadoria humana**.
 
-A stack foi Vue 3 com TypeScript e Pinia no front-end, Java 17 com Spring Boot no back-end, Python 3.12 com FastAPI no serviço de ML, PostgreSQL 16 com a extensão pgvector como banco relacional e vetorial, Redis 7 Streams como fila de indexação, Keycloak para autenticação e autorização, Gotenberg para conversão de documentos, Ollama com o modelo Qwen 2.5 3B Instruct como LLM local, nginx como entrada única e Docker com Dev Container para o ambiente de desenvolvimento. O projeto foi organizado em quatro repositórios (um *parent* com submódulos e três de produto), com Jira e Confluence na gestão e GitHub Actions na integração contínua (CI).
+A stack foi Vue 3 com TypeScript e Pinia no front-end, Java 17 com Spring Boot no back-end e Python 3.12 com FastAPI no serviço de ML. Os dados ficaram no PostgreSQL 16 com a extensão pgvector, como banco relacional e vetorial, e a fila de indexação no Redis 7 Streams. Completaram a stack o Keycloak para autenticação e autorização, o Gotenberg para conversão de documentos, o Ollama com o modelo Qwen 2.5 3B Instruct como LLM local, o nginx como entrada única e o Docker com Dev Container para o ambiente de desenvolvimento. O projeto foi organizado em quatro repositórios (um *parent* com submódulos e três de produto), com Jira e Confluence na gestão e GitHub Actions na integração contínua (CI).
 
 <div align="center">
 <img src="assets/akpedia-arquitetura.png" alt="Arquitetura base do Akpedia: client Vue, server Spring Boot, serviço de ML em Python e banco PostgreSQL com PGVector" width="820">
@@ -656,10 +656,10 @@ A stack foi Vue 3 com TypeScript e Pinia no front-end, Java 17 com Spring Boot n
 <details>
     <summary><b>Arquitetura da solução e divisão de responsabilidades entre os serviços</b></summary><br>
         <p>
-            A primeira decisão do projeto foi a forma: <b>três serviços independentes</b> (client, server e ML), cada um no seu repositório, agregados por um repositório <i>parent</i> com submódulos, Dev Container e uma CLI própria para subir o ambiente. Isso permitiu que cada parte tivesse o seu próprio CI e o seu próprio ciclo de Pull Request, sem que ninguém precisasse instalar Java, Node e Python na máquina para rodar o projeto.
+            A primeira decisão do projeto foi a forma: <b>três serviços independentes</b> (client, server e ML), cada um no seu repositório, agregados por um repositório <i>parent</i> com submódulos, Dev Container e uma CLI própria para subir o ambiente. Isso permitiu que cada parte tivesse o seu próprio CI e o seu próprio ciclo de Pull Request, sem que ninguém precisasse instalar Java, Node e Python na máquina para executar o projeto.
         </p>
         <p>
-            A decisão mais consequente dessa etapa foi definir que o <b>serviço de ML é <i>stateless</i></b>: ele recebe conteúdo e devolve o resultado do processamento, e <b>não acessa o banco</b>. O back-end é o único dono do banco de dados, e com isso concentra também as regras de acesso. Houve uma proposta inicial de dar ao serviço de ML uma conexão direta ao banco, que foi declinada: dois donos do mesmo schema significam duas fontes de verdade sobre a estrutura dos dados e, pior, dois lugares onde a regra de "quem pode ver o quê" precisaria ser mantida em sincronia. Na arquitetura final do sistema, todo o controle de acesso ficou em um único serviço.
+            A decisão mais consequente dessa etapa foi definir que o <b>serviço de ML é <i>stateless</i></b>: ele recebe conteúdo e devolve o resultado do processamento, e <b>não acessa o banco</b>. O back-end é o único dono do banco de dados, e com isso concentra também as regras de acesso. Houve uma proposta inicial de dar ao serviço de ML uma conexão direta ao banco, e ela foi declinada. Dois donos do mesmo schema significam duas fontes de verdade sobre a estrutura dos dados e, pior, dois lugares onde a regra de "quem pode ver o quê" precisaria ser mantida em sincronia. Na arquitetura final do sistema, todo o controle de acesso ficou em um único serviço.
         </p>
         <p>
             Também definimos uma <b>entrada única</b> para a aplicação, com um proxy reverso à frente dos serviços: front-end, API e login passaram a ser servidos sob o mesmo endereço. A alternativa era cada serviço na sua porta, o que vinha nos custando uma sequência de problemas de CORS e de cookie entre origens, e que, mais adiante, complicaria a integração com o provedor de identidade.
@@ -673,7 +673,7 @@ A stack foi Vue 3 com TypeScript e Pinia no front-end, Java 17 com Spring Boot n
             Revisei e fechei o modelo de dados do projeto a partir do DBML inicial, e as correções que apliquei definiram o schema que durou até o fim do semestre. As principais:
         </p>
         <p>
-            <b>Separação entre o documento e o arquivo.</b> O binário saiu da tabela de documentos e foi para uma tabela própria, em relação um para um, para que listar documentos não carregasse o arquivo inteiro junto, que é o caso de uso mais frequente do sistema e não precisa necessariamente do conteúdo.
+            <b>Separação entre o documento e o arquivo.</b> O binário saiu da tabela de documentos e foi para uma tabela própria, em relação um para um, para que listar documentos não carregasse o arquivo inteiro junto, já que a listagem é o caso de uso mais frequente e não precisa do conteúdo.
         </p>
         <p>
             <b>Estados explícitos em vez de texto livre.</b> O ciclo de vida do documento (rascunho, pendente de aprovação, aprovado, recusado, arquivado) e o estado do processamento viraram domínios fechados, validados pelo próprio banco.
@@ -685,7 +685,7 @@ A stack foi Vue 3 com TypeScript e Pinia no front-end, Java 17 com Spring Boot n
             <b>Um banco só, com dois papéis.</b> Em vez de subir um banco vetorial dedicado ao lado do relacional, adotamos o PostgreSQL com a extensão <b>pgvector</b>, deixando o mesmo SGBD atender à carga transacional e à busca por similaridade. Optamos por isolar os vetores em uma tabela própria, mantendo a centralização. O que a centralização agregou foi justamente o controle de acesso: o filtro por setor e a busca por similaridade acontecem na mesma consulta, e não em dois sistemas que precisariam concordar entre si.
         </p>
         <p>
-            <b>Camada vetorial.</b> Os embeddings ficam em tabela própria, como dito anteriormente, com um índice de busca aproximada por similaridade de cosseno. Cada vetor guarda o registro de qual modelo o gerou, e a busca leva isso em conta, assim, uma troca futura do modelo de embedding não mistura vetores de espaços diferentes.
+            <b>Camada vetorial.</b> Os embeddings ficam em tabela própria, como dito anteriormente, com um índice de busca aproximada por similaridade de cosseno. Cada vetor guarda o registro de qual modelo o gerou, e a busca leva isso em conta. Assim, uma troca futura do modelo de embedding não mistura vetores de espaços diferentes.
         </p>
         <p>
             <b>Modelo de acesso.</b> A cadeia vai do usuário ao setor, do setor às categorias de documento que ele enxerga e da categoria às permissões. Toda permissão é relativa a uma categoria, por desenho: não existe um papel que veja tudo por omissão. Quando o escopo da Sprint 3 pediu "rótulos por departamento", a estrutura <b>já existia</b> desde a modelagem inicial e estava apenas vazia.
@@ -712,7 +712,7 @@ A stack foi Vue 3 com TypeScript e Pinia no front-end, Java 17 com Spring Boot n
             O fluxo ficou: o back-end pede ao ML o embedding da pergunta, busca os trechos mais próximos já filtrados por setor, aplica um corte de similaridade e envia pergunta e trechos ao ML, que monta o prompt e chama o LLM. Na volta, o back-end descarta qualquer fonte citada que não estava entre os trechos enviados, para não aceitar um documento alucinado pelo modelo. Se nenhum trecho passa do corte, o sistema responde que não encontrou a informação e <b>nem chega a chamar o LLM</b>.
         </p>
         <p>
-            As calibragens do pipeline também foram decididas nessa frente, cada uma com um porquê: o tamanho do trecho e a sobreposição entre trechos, para não cortar uma informação ao meio na fronteira; a escolha de um modelo de embedding <b>multilíngue</b>, porque a base tem documentos em português e em inglês e a pergunta pode vir em qualquer um dos dois; e a nota de corte de similaridade, que define quando o sistema prefere dizer "não encontrei" a responder com um trecho pouco relacionado. Em um sistema de consulta técnica, responder errado custa mais do que não responder.
+            As calibragens do pipeline também foram decididas nessa frente, cada uma com um porquê. O tamanho do trecho e a sobreposição entre trechos evitam cortar uma informação ao meio na fronteira. O modelo de embedding é <b>multilíngue</b>, porque a base tem documentos em português e em inglês e a pergunta pode vir em qualquer um dos dois. A nota de corte de similaridade define quando o sistema prefere dizer "não encontrei" a responder com um trecho pouco relacionado. Em um sistema de consulta técnica, responder errado custa mais do que não responder.
         </p>
         <br>
         <div align="center">
@@ -742,13 +742,13 @@ A stack foi Vue 3 com TypeScript e Pinia no front-end, Java 17 com Spring Boot n
 <details>
     <summary><b>Chatbot com LLM local: escolha do modelo, do runtime e do contrato</b></summary><br>
         <p>
-            Dado que a premissa do projeto é que <b>documento técnico da Akaer não sai da máquina</b>, e mandar trechos de documentação de engenharia para uma API externa contraria isso independentemente do contrato de quem está do outro lado, definimos um LLM rodando localmente, com <b>Ollama</b> como runtime e <b>Qwen 2.5 3B Instruct</b> como modelo.
+            A premissa do projeto é que <b>documento técnico da Akaer não sai da máquina</b>. Mandar trechos de documentação de engenharia para uma API externa contraria isso, independentemente do contrato de quem está do outro lado. Por isso definimos um LLM executado localmente, com <b>Ollama</b> como runtime e <b>Qwen 2.5 3B Instruct</b> como modelo.
         </p>
         <p>
-            Os critérios do modelo foram: rodar sem placa de vídeo dedicada, dentro da memória das máquinas do time, escrever bem em português e ter licença aberta. Em contrapartida, um modelo pequeno erra mais, o que reforçou a decisão de que ele só responde a partir de trechos recuperados, nunca do próprio conhecimento. Prezamos também para que o modelo fosse <b>trocável por configuração</b>, sem mudança de código, para que a escolha pudesse ser revista sem custo, e que o serviço do LLM ficasse acessível apenas pela rede interna da aplicação.
+            Os critérios do modelo foram: rodar sem placa de vídeo dedicada, dentro da memória das máquinas do time, escrever bem em português e ter licença aberta. Em contrapartida, um modelo pequeno erra mais, o que reforçou a decisão de que ele só responde a partir de trechos recuperados, nunca do próprio conhecimento. Zelamos também para que o modelo fosse <b>trocável por configuração</b>, sem mudança de código, para que a escolha pudesse ser revista sem custo, e que o serviço do LLM ficasse acessível apenas pela rede interna da aplicação.
         </p>
         <p>
-            Na forma de integrar, optamos pela interface nativa do Ollama em vez da camada de compatibilidade mais conhecida, porque só ela permite controlar explicitamente o <b>tamanho da janela de contexto</b>. Sem esse controle, um conteúdo maior que o padrão é cortado silenciosamentee no começo e ele passa a responder sem as instruções, sem erro nenhum para avisar. É uma falha que não aparece em teste e só se manifesta como resposta estranha em produção. Também ficou definido que indisponibilidade do modelo vira um aviso explícito na interface, em vez de resposta vazia, e que o registro de log guarda apenas métricas de uso, nunca o conteúdo da pergunta nem o do documento.
+            Na forma de integrar, optamos pela interface nativa do Ollama em vez da camada de compatibilidade mais conhecida, porque só ela permite controlar explicitamente o <b>tamanho da janela de contexto</b>. Sem esse controle, um conteúdo maior que o padrão é cortado silenciosamente no início e o modelo passa a responder sem as instruções, sem erro nenhum para avisar. É uma falha que não aparece em teste e só se manifesta como resposta estranha em produção. Também ficou definido que indisponibilidade do modelo vira um aviso explícito na interface, em vez de resposta vazia, e que o registro de log guarda apenas métricas de uso, nunca o conteúdo da pergunta nem o do documento.
         </p>
         <p>
             Do lado do prompt, o sistema é instruído a responder <b>somente</b> com base nos trechos recebidos, a citar a fonte de cada item e a declarar explicitamente quando a resposta não está nos documentos.
@@ -777,7 +777,7 @@ A stack foi Vue 3 com TypeScript e Pinia no front-end, Java 17 com Spring Boot n
             Conduzi as cerimônias do time ao longo das três sprints, kick-off em agosto e sprints de três semanas entre setembro e novembro, com acompanhamento de board, burndown e impedimentos no <b>Jira</b> e documentação no <b>Confluence</b>. A equipe foi composta por uma P.O., um Scrum Master e três desenvolvedores.
         </p>
         <p>
-            O trabalho de planejamento mais denso foi o da Sprint 3, o escopo de acesso seguro e personalizado por setor. Partimos de uma lista de 46 sugestões de tarefa e a reduzimos, em iterações com o time, a <b>26 tasks estimadas em 184 horas</b>, distribuídas entre back-end, front-end, IA e documentação, com dependências explícitas e um Gantt.
+            O trabalho de planejamento mais denso foi o da Sprint 3, o escopo de acesso seguro e personalizado por setor. Partimos de uma lista de 46 sugestões de tarefa e a reduzimos, em iterações com o time, a <b>26 tarefas estimadas em 184 horas</b>, distribuídas entre back-end, front-end, IA e documentação, com dependências explícitas e um Gantt.
         </p>
         <p>
             Também defini as convenções que sustentaram o fluxo de contribuição: padrão de nomeação de branch e de commit verificado automaticamente, revisão obrigatória por outro membro antes de qualquer merge e uma esteira de integração contínua por repositório, com os testes rodando contra banco e fila de verdade em vez de simulações. Acompanhei as revisões das três frentes ao longo do semestre.
@@ -829,7 +829,7 @@ A stack foi Vue 3 com TypeScript e Pinia no front-end, Java 17 com Spring Boot n
 <details>
     <summary><b>Antecipação de risco</b></summary><br>
         <p>
-            Boa parte do que desenhei nesse semestre existe por causa de falhas que ainda não tinham acontecido: o worker que morre no meio da indexação, a aprovação que é gravada mas não chega à fila, o prompt truncado em silêncio que faz o modelo responder sem as regras, o trecho de uma categoria restrita que chegaria ao LLM se o filtro fosse aplicado depois.
+            Boa parte do que desenhei nesse semestre existe por causa de falhas que ainda não tinham acontecido. Entre elas: o worker que morre no meio da indexação, a aprovação que é gravada mas não chega à fila, o prompt truncado em silêncio que faz o modelo responder sem as regras e o trecho de uma categoria restrita que chegaria ao LLM se o filtro fosse aplicado depois.
         </p>
 </details>
 <br>

@@ -1,12 +1,12 @@
 # Portfólio Banco de Dados
 
 <div align="center">
-<img src="assets/portfolio_banner.png" alt="Tela Home do Sistema de Avaliação PACER" width="100%">
+<img src="assets/portfolio_banner.png" alt="Banner do Portfólio Banco de Dados da Fatec São José dos Campos, com foto de Felipe Reis e e-mail de contato" width="100%">
 </div>
 <br>
 
 <details>
-<summary><h4 style="display: inline">Índice</h3></summary>
+<summary><b>Índice</b></summary>
 
 - [Introdução](#introdução)
 - [Visão Geral dos Projetos](#visão-geral-dos-projetos)
@@ -36,6 +36,10 @@
   - [Hard Skills](#hard-skills-4)
   - [Soft Skills](#soft-skills-4)
 - [6º Semestre 2026-2](#6º-semestre-2026-2)
+  - [Descrição](#descrição-5)
+  - [Contribuições Individuais](#contribuições-individuais-5)
+  - [Hard Skills](#hard-skills-5)
+  - [Soft Skills](#soft-skills-5)
 
 </details>
 
@@ -58,7 +62,7 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
 | 5º · 2026-1 | Steam Ducks | SCAR | SIATT | Dev Full-Stack (foco em Dados) | Python/Django, FastAPI, PostgreSQL, AWS S3, Vue.js, Docker | [🔗](https://github.com/Steam-Ducks/strategic-cost-analytics) [🔗](https://github.com/Steam-Ducks/sca-api) |
 | 6º · 2026-2 | Steam Ducks | Akpedia | Akaer | Scrum Master e Arquitetura | Java/Spring Boot, Python/FastAPI, Vue.js, PostgreSQL + pgvector, Redis, Keycloak, Ollama, Docker | [🔗](https://github.com/Steam-Ducks/akpedia) |
 
-## 1º - Semestre 2024 - 1
+## 1º Semestre 2024-1
 
 **Equipe:** AlphaCode &nbsp;·&nbsp; **Projeto:** Calculadora Científica &nbsp;·&nbsp; **Parceiro:** CADI — Fatec São José dos Campos <br>
 **Meu papel:** Scrum Master e Desenvolvedor &nbsp;·&nbsp; **Repositório:** [fatec-API-01](https://github.com/GustavoNMendes01/fatec-API-01)
@@ -148,7 +152,7 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
 </details>
 <br>
 
-## 2º - Semestre 2024 - 2
+## 2º Semestre 2024-2
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/felpzreiz/API-Sistema-de-Avaliacao-PACER/main/documentacao/ImagesReadME/img.png" alt="Tela Home do Sistema de Avaliação PACER" width="600">
@@ -245,16 +249,16 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
         </p>
 </details>
 
-## 3º - Semestre 2025 - 1
+## 3º Semestre 2025-1
 
 
 <div align="center">
-<img src="assets/pontual-tela-login.png" alt="Modelo relacional do banco de dados do Pontual" width="600">
+<img src="assets/pontual-tela-login.png" alt="Tela de login da Pontual" width="600">
 </div>
 <br>
 
 <div align="center">
-<img src="assets/pontual-registros-de-ponto.png" alt="Modelo relacional do banco de dados do Pontual" width="600">
+<img src="assets/pontual-registros-de-ponto.png" alt="Espelho de ponto da Pontual com os registros de um colaborador filtrados por período" width="600">
 </div>
 <br>
 
@@ -347,7 +351,7 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
         </p>
 </details>
 
-## 4º - Semestre 2025 - 2
+## 4º Semestre 2025-2
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/Steam-Ducks/traffic-monitoring-system/main/assets/sprint1.gif" alt="Demonstração do Trafegou" width="600">
@@ -452,7 +456,7 @@ O back-end foi construído em Java com Spring Boot e o front-end em Vue.js com T
 </details>
 <br>
 
-## 5º - Semestre 2026 - 1
+## 5º Semestre 2026-1
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/Steam-Ducks/strategic-cost-analytics/main/assets/sprint-1/dashboard-1.png" alt="Dashboard do SCAR" width="600">
@@ -479,7 +483,7 @@ A stack foi Python com Django no back-end, PostgreSQL como Data Warehouse, Vue.j
 <details>
     <summary><b>API de simulação da fonte de dados (FastAPI + AWS S3)</b></summary><br>
         <div align="center">
-        <img src="assets/s3.png" alt="Dashboard do SCAR" width="600">
+        <img src="assets/s3.png" alt="Bucket no Amazon S3 com os arquivos Parquet servidos pela sca-api" width="600">
         </div>
         <br>
         <p>
@@ -624,7 +628,7 @@ A stack foi Python com Django no back-end, PostgreSQL como Data Warehouse, Vue.j
 </details>
 <br>
 
-## 6º - Semestre 2026 - 2
+## 6º Semestre 2026-2
 
 <div align="center">
 <img src="assets/akpedia-chat-rag.png" alt="Chat com IA do Akpedia respondendo com base nos documentos e citando a fonte" width="700">

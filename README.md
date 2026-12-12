@@ -40,6 +40,7 @@
   - [Contribuições Individuais](#contribuições-individuais-5)
   - [Hard Skills](#hard-skills-5)
   - [Soft Skills](#soft-skills-5)
+- [Evolução das Hard Skills](#evolução-das-hard-skills)
 
 </details>
 
@@ -50,6 +51,8 @@ Atualmente, estou no último semestre de Tecnologia em Banco de Dados pela FATEC
 Durante a graduação, desenvolvi conhecimentos em bancos de dados, engenharia de software e desenvolvimento de aplicações, além de experiência prática com projetos reais utilizando Scrum. 
 
 Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, PySpark e Pandas em projetos de modelagem, processamento e análise de dados, incluindo KPIs, modelos preditivos, análises estatísticas e experimentos de precificação. Atualmente, busco me especializar em Engenharia de Dados, Analytics Engineering e Data Science, com foco em Estatística, testes de hipóteses e análise experimental.
+
+**Contato:** [LinkedIn](https://www.linkedin.com/in/felipe-reiss/) &nbsp;·&nbsp; [GitHub](https://github.com/felpzreiz) &nbsp;·&nbsp; felipereisdebrito@gmail.com
 
 ## Visão Geral dos Projetos
 
@@ -161,6 +164,11 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/felpzreiz/API-Sistema-de-Avaliacao-PACER/main/documentacao/ImagesReadME/img.png" alt="Tela Home do Sistema de Avaliação PACER" width="600">
+</div>
+<br>
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/felpzreiz/API-Sistema-de-Avaliacao-PACER/main/documentacao/ImagesReadME/img8.png" alt="Tela de avaliação do PACER, em que o aluno distribui pontos para si e para os colegas por critério" width="600">
 </div>
 <br>
 
@@ -901,3 +909,67 @@ A stack foi Vue 3 com TypeScript e Pinia no front-end, Java 17 com Spring Boot n
             Trabalhar com documentação técnica de uma empresa de engenharia aeronáutica impõe um limite que não é negociável por conveniência de implementação. Sustentei esse limite nas duas pontas: o conteúdo dos documentos não sai da infraestrutura do projeto, o que levou ao LLM local em um container sem porta publicada; e o acesso é verificado na origem da consulta, não na apresentação do resultado. Em um sistema que responde em linguagem natural, confiar que o modelo vai omitir o que não deveria ver é uma garantia que não existe.
         </p>
 </details>
+
+## Evolução das Hard Skills
+
+Níveis declarados em cada semestre, na mesma escala usada nas seções acima. `B` Básico · `I` Intermediário · `A` Avançado · `—` não trabalhada no semestre.
+
+| Hard skill | 1º | 2º | 3º | 4º | 5º | 6º |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|
+| **Banco de dados e engenharia de dados** | | | | | | |
+| SQL | — | `I` | — | `A` | `A` | — |
+| PostgreSQL | — | `I` | `I`¹ | — | `A` | `A` |
+| Modelagem de Dados | — | `I` | — | — | — | `A` |
+| JDBC e camada de acesso a dados | — | `I` | — | — | — | — |
+| Data Warehouse e Modelagem Dimensional | — | — | — | — | `A` | — |
+| Engenharia de Dados e ETL | — | — | — | — | `A` | — |
+| Arquitetura Medalhão | — | — | — | — | `A` | — |
+| Observabilidade de Pipeline | — | — | — | — | `A` | — |
+| Testes de Qualidade de Dados | — | — | — | — | `I` | — |
+| Pandas | — | — | — | — | `I` | — |
+| Banco de Dados Vetorial | — | — | — | — | — | `I` |
+| Versionamento de Schema | — | — | — | — | — | `A` |
+| Rastreabilidade (histórico de alterações) | — | — | `A` | — | — | — |
+| Modelagem de Indicadores | — | — | — | `A` | — | — |
+| Visualização de Dados | — | — | — | `A` | — | — |
+| Exportação de Relatórios | — | — | — | — | `I` | — |
+| **Back-end e arquitetura** | | | | | | |
+| Lógica de Programação | `I` | — | — | — | — | — |
+| Matemática Aplicada | `I` | — | — | — | — | — |
+| Java e Spring Boot | — | `I` | — | `I` | — | `B`² |
+| JavaFX e FXML | — | `B` | — | — | — | — |
+| Python | — | — | — | — | `A` | — |
+| FastAPI | — | — | — | — | `I` | `B`² |
+| Django | — | — | — | — | `B` | — |
+| Strategy Pattern | — | — | — | `I` | — | — |
+| Regras de Alerta | — | — | — | `I` | — | — |
+| Integração via API REST | — | — | `A` | — | `A` | — |
+| AWS S3 | — | — | — | — | `B` | — |
+| Gestão de Credenciais | — | — | — | — | `I` | — |
+| Segurança de Aplicação | — | — | — | — | — | `I` |
+| Arquitetura de Software | — | — | — | — | — | `I` |
+| Arquitetura de RAG | — | — | — | — | — | `I` |
+| Mensageria e Filas (Redis Streams) | — | — | — | — | — | `I` |
+| Processamento Assíncrono | — | — | — | — | — | `I` |
+| LLM Local (Ollama + Qwen 2.5) | — | — | — | — | — | `I` |
+| Embeddings e Busca Semântica | — | — | — | — | — | `I` |
+| Engenharia de Prompts | — | — | — | — | — | `I` |
+| Seleção de Tecnologia | — | — | — | — | — | `A` |
+| **Front-end** | | | | | | |
+| JavaScript e TypeScript | `B` | — | `I` | `I` | `I` | — |
+| HTML e CSS | `B` | — | — | — | — | — |
+| Vue.js | — | — | `I` | `I` | `I` | — |
+| UI/UX Design | — | — | `B` | — | — | — |
+| Figma to Code | — | — | `B` | — | — | — |
+| **Qualidade, infraestrutura e processo** | | | | | | |
+| Git e GitHub (com submódulos a partir do 3º) | `I` | — | `I` | `I` | — | `I` |
+| Docker | — | — | — | `I` | `I` | `I` |
+| Integração Contínua (GitHub Actions) | — | — | — | — | `I` | `I` |
+| Testes Automatizados | — | — | — | — | `I` | — |
+| SonarQube | — | — | — | — | `B` | — |
+| Padronização de Código | — | — | — | — | `A` | — |
+| Documentação Ágil | `I` | — | — | — | — | — |
+| Jira, Confluence e Miro | — | `I` | — | `A` | `A` | `A` |
+
+¹ Supabase, banco PostgreSQL gerenciado. <br>
+² Uso de leitura e revisão de código para sustentar as decisões de arquitetura, não de implementação.

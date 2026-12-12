@@ -57,7 +57,7 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
 |:---:|:---|:---|:---|:---|:---|:---:|
 | 1º · 2024-1 | AlphaCode | Calculadora Científica | CADI · Fatec SJC | Scrum Master e Dev | TypeScript, JavaScript, HTML/CSS | [🔗](https://github.com/GustavoNMendes01/fatec-API-01) |
 | 2º · 2024-2 | AlphaCode | Sistema de Avaliação PACER | CADI · Fatec SJC | Scrum Master e Dev | Java, JavaFX, PostgreSQL, JDBC | [🔗](https://github.com/felpzreiz/API-Sistema-de-Avaliacao-PACER) |
-| 3º · 2025-1 | Steam Ducks | Pontual | Altave | Dev Front-end e Integração | Vue.js, Java/Spring Boot, Supabase | [🔗](https://github.com/Steam-Ducks/point-system) |
+| 3º · 2025-1 | Steam Ducks | Pontual (Sistema de Ponto) | Altave | Dev Front-end e Integração | Vue.js, Java/Spring Boot, Supabase | [🔗](https://github.com/Steam-Ducks/point-system) |
 | 4º · 2025-2 | Steam Ducks | Trafegou | Prefeitura de SJC | Dev Full-Stack | Java/Spring Boot, Vue.js, TypeScript, Docker | [🔗](https://github.com/Steam-Ducks/traffic-monitoring-system) |
 | 5º · 2026-1 | Steam Ducks | SCAR | SIATT | Dev Full-Stack (foco em Dados) | Python/Django, FastAPI, PostgreSQL, AWS S3, Vue.js, Docker | [🔗](https://github.com/Steam-Ducks/strategic-cost-analytics) [🔗](https://github.com/Steam-Ducks/sca-api) |
 | 6º · 2026-2 | Steam Ducks | Akpedia | Akaer | Scrum Master e Arquitetura | Java/Spring Boot, Python/FastAPI, Vue.js, PostgreSQL + pgvector, Redis, Keycloak, Ollama, Docker | [🔗](https://github.com/Steam-Ducks/akpedia) |
@@ -187,8 +187,8 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
 <br> 
 
 <details> 
-    <summary><b>Classe DAO e camada de acesso a dados</b></summary><br> <p>
-        Desenvolvi a classe DAO (Data Access Object), responsável por implementar as operações de CRUD (Create, Read, Update e Delete) no banco de dados, e uma classe dedicada a centralizar as operações SQL. Essa camada foi essencial para separar a lógica de acesso a dados da lógica de negócio, seguindo boas práticas de arquitetura, e passou por uma reorganização ao longo do projeto para agrupar as queries por responsabilidade.
+    <summary><b>Camada de acesso a dados</b></summary><br> <p>
+        Desenvolvi a camada de acesso a dados no pacote <code>conexao</code>, inspirada no padrão DAO (Data Access Object): a classe <code>Conexao</code> abre a conexão com o PostgreSQL, e a classe <code>OperacoesSQL</code> centraliza as operações de CRUD (Create, Read, Update e Delete) e as demais consultas SQL. Essa camada foi essencial para separar a lógica de acesso a dados da lógica de negócio, seguindo boas práticas de arquitetura, e passou por uma reorganização ao longo do projeto para agrupar as queries por responsabilidade.
     </p> 
 </details>
 <br>
@@ -234,7 +234,7 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
 
 - **SQL** — `Avançado` · consultas com JOIN, agregações e cálculo de médias.
 
-- **DAO** — `Intermediário` · implementação de CRUD com separação de responsabilidades.
+- **Camada de Acesso a Dados** — `Intermediário` · pacote `conexao`, com `Conexao` e `OperacoesSQL`, separado da lógica de negócio.
 
 - **Modelagem de Dados** — `Avançado` · construção do modelo DER e das restrições de integridade.
 
@@ -267,7 +267,7 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
 </div>
 <br>
 
-**Equipe:** Steam Ducks &nbsp;·&nbsp; **Projeto:** Pontual &nbsp;·&nbsp; **Parceiro:** Altave <br>
+**Equipe:** Steam Ducks &nbsp;·&nbsp; **Projeto:** Pontual (Sistema de Ponto) &nbsp;·&nbsp; **Parceiro:** Altave <br>
 **Meu papel:** Desenvolvedor Front-end, com forte atuação na integração com a API &nbsp;·&nbsp; **Repositório:** [point-system](https://github.com/Steam-Ducks/point-system)
 
 > **Foco da minha atuação como Dev:** sem o papel de Scrum Master, este foi o semestre em que concentrei o tempo em código. Entreguei o espelho de ponto e o histórico de alterações em linha do tempo, os componentes de tabela e paginação reaproveitados em várias telas, a regra de jornada que atravessa a meia-noite e a integração do front-end com a API REST em Spring Boot.

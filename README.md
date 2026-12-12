@@ -122,7 +122,7 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
 
 > Escala de proficiência: `Básico` uso pontual, com apoio · `Intermediário` uso autônomo no dia a dia · `Avançado` uso profissional recorrente, com decisões de design.
 
-- **Lógica de Programação** — `Avançado` · construção de algoritmos do zero, com condicionais, laços e tratamento de entrada.
+- **Lógica de Programação** — `Intermediário` · construção de algoritmos do zero, com condicionais, laços e tratamento de entrada.
 
 - **TypeScript e JavaScript** — `Básico` · reescrita do produto final em linguagem tipada, com organização em módulos.
 
@@ -130,9 +130,9 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
 
 - **Matemática Aplicada** — `Intermediário` · conversão entre bases numéricas e fórmulas de juros simples e compostos.
 
-- **Git e GitHub** — `Avançado` · versionamento, organização de repositório e histórico de commits.
+- **Git e GitHub** — `Intermediário` · versionamento, organização de repositório e histórico de commits.
 
-- **Documentação Ágil** — `Avançado` · escrita e manutenção de backlog do produto e backlog por sprint.
+- **Documentação Ágil** — `Intermediário` · escrita e manutenção de backlog do produto e backlog por sprint.
 
 #### <b>Soft Skills</b>
 
@@ -228,17 +228,17 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
 
 - **JavaFX e FXML** — `Básico` · criação de interface gráfica com Scene Builder para interação do usuário.
 
-- **PostgreSQL** — `Avançado` · manipulação e administração de banco de dados relacional.
+- **PostgreSQL** — `Intermediário` · criação e manipulação de banco de dados relacional.
 
 - **JDBC** — `Intermediário` · conexão entre aplicação Java e banco de dados.
 
-- **SQL** — `Avançado` · consultas com JOIN, agregações e cálculo de médias.
+- **SQL** — `Intermediário` · consultas com JOIN, agregações e cálculo de médias.
 
 - **Camada de Acesso a Dados** — `Intermediário` · pacote `conexao`, com `Conexao` e `OperacoesSQL`, separado da lógica de negócio.
 
-- **Modelagem de Dados** — `Avançado` · construção do modelo DER e das restrições de integridade.
+- **Modelagem de Dados** — `Intermediário` · construção do modelo DER e das restrições de integridade.
 
-- **Jira e Miro** — `Avançado` · gestão de backlog e de tarefas da equipe.
+- **Jira e Miro** — `Intermediário` · gestão de backlog e de tarefas da equipe.
 
 #### <b>Soft Skills</b>
 
@@ -818,7 +818,11 @@ A stack foi Vue 3 com TypeScript e Pinia no front-end, Java 17 com Spring Boot n
 
 - **Embeddings e Busca Semântica** — `Intermediário` · modelo multilíngue, estratégia de divisão do texto e calibragem da nota de corte.
 
-- **Java com Spring Boot e Python com FastAPI** — `Básico` · leitura e revisão do código das duas frentes para sustentar as decisões de arquitetura.
+- **Java com Spring Boot e Python com FastAPI** — `Básico` · neste semestre o uso foi de leitura e revisão do código das duas frentes, para sustentar as decisões de arquitetura, e não de implementação. O nível reflete esse tipo de uso, não uma perda em relação ao 4º semestre, em que Java e Spring Boot estavam em `Intermediário` com código escrito por mim.
+
+- **Engenharia de Prompts** — `Intermediário` · instruções para o modelo responder só com os trechos recebidos, citar a fonte de cada item e declarar quando a resposta não está nos documentos, com corte de similaridade antes de chamar o LLM.
+
+- **Segurança de Aplicação** — `Intermediário` · controle de acesso aplicado na própria consulta de recuperação, LLM acessível apenas pela rede interna e log sem o conteúdo das perguntas e dos documentos.
 
 - **Docker e Dev Container** — `Intermediário` · ambiente reprodutível com múltiplos serviços, com ferramentas e versões fixadas para todo o time.
 

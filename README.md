@@ -65,7 +65,10 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
 ## 1º Semestre 2024-1
 
 **Equipe:** AlphaCode &nbsp;·&nbsp; **Projeto:** Calculadora Científica &nbsp;·&nbsp; **Parceiro:** CADI — Fatec São José dos Campos <br>
-**Meu papel:** Scrum Master e Desenvolvedor &nbsp;·&nbsp; **Repositório:** [fatec-API-01](https://github.com/GustavoNMendes01/fatec-API-01)
+**Meu papel:** Scrum Master e Desenvolvedor &nbsp;·&nbsp; **Repositório:** [fatec-API-01](https://github.com/GustavoNMendes01/fatec-API-01) <br>
+**Tamanho da equipe:** 8 integrantes (1 P.O., 1 Scrum Master e 6 desenvolvedores) &nbsp;·&nbsp; **Sprints:** 4
+
+> **Escopo:** As 15 tarefas do backlog do produto, todas concluídas: menu, operações básicas, fatorial, equação de 2º grau, conversão de base numérica, concatenação de strings e juros simples e compostos, com a reescrita final em TypeScript e a interface em HTML.
 
 ### Descrição
 
@@ -136,16 +139,18 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
 
 #### <b>Soft Skills</b>
 
+> Escala nas soft skills: a mesma das hard skills, com um critério próprio para o topo. `Básico` pratico com apoio · `Intermediário` pratico com autonomia · `Avançado` conduzo outras pessoas nessa competência, não apenas a pratico bem.
+
 <details>
-    <summary><b>Liderança</b></summary><br>
+    <summary><b>Liderança</b> — <code>Avançado</code></summary><br>
         <p>
-            Fui Scrum Master de uma equipe de oito integrantes, nenhum com experiência anterior em programação. Concentrar o desenvolvimento em mim seria mais rápido, mas dividi a calculadora em operações independentes e acompanhei cada dupla para destravar o que aparecia pelo caminho. As quatro sprints fecharam com todas as operações entregues e com todos tendo escrito código.
+            Fui Scrum Master de uma equipe de oito integrantes, nenhum com experiência anterior em programação. Concentrar o desenvolvimento em mim seria mais rápido, mas dividi a calculadora em operações independentes e acompanhei cada dupla para destravar o que aparecia pelo caminho. As quatro sprints fecharam com as 15 tarefas do backlog concluídas e com todos tendo escrito código.
         </p>
 </details>
 <br>
 
 <details>
-    <summary><b>Planejamento</b></summary><br>
+    <summary><b>Planejamento</b> — <code>Intermediário</code></summary><br>
         <p>
             Na primeira sprint ninguém tinha clareza da divisão de tarefas e dois integrantes acabaram fazendo o mesmo trabalho. Passei a manter o backlog do produto e o de cada sprint no README, com prioridade, sprint de entrega e status. A equipe ganhou um ponto único de consulta do andamento e o retrabalho não voltou a acontecer.
         </p>
@@ -160,7 +165,10 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
 <br>
 
 **Equipe:** AlphaCode &nbsp;·&nbsp; **Projeto:** Sistema de Avaliação PACER &nbsp;·&nbsp; **Parceiro:** CADI — Fatec São José dos Campos <br>
-**Meu papel:** Scrum Master e Desenvolvedor &nbsp;·&nbsp; **Repositório:** [API-Sistema-de-Avaliacao-PACER](https://github.com/felpzreiz/API-Sistema-de-Avaliacao-PACER)
+**Meu papel:** Scrum Master e Desenvolvedor &nbsp;·&nbsp; **Repositório:** [API-Sistema-de-Avaliacao-PACER](https://github.com/felpzreiz/API-Sistema-de-Avaliacao-PACER) <br>
+**Tamanho da equipe:** 6 integrantes (1 P.O., 1 Scrum Master e 4 desenvolvedores) &nbsp;·&nbsp; **Sprints:** 4
+
+> **Escopo:** 6 User Stories, uma por requisito do parceiro: seleção dos alunos, importação de alunos e grupos por arquivo, autoavaliação e avaliação dos colegas, critérios de avaliação, calendário de sprints e consulta de notas e médias.
 
 ### Descrição
 
@@ -218,6 +226,7 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
     <summary><b>Fluxo de trabalho com Git</b></summary><br> <p>
         Mantive o fluxo de versionamento da equipe com uma branch por sprint (<code>sprint1</code> a <code>sprint4</code>) e integração à <code>main</code> por Pull Request. Isso manteve o histórico do repositório organizado por ciclo de entrega e deu à equipe um ponto de revisão antes de cada merge.
     </p> 
+        <p><b>Pull Requests:</b> <a href="https://github.com/felpzreiz/API-Sistema-de-Avaliacao-PACER/pull/10">API-Sistema-de-Avaliacao-PACER#10</a> · <a href="https://github.com/felpzreiz/API-Sistema-de-Avaliacao-PACER/pull/13">API-Sistema-de-Avaliacao-PACER#13</a></p>
 </details>
 
 ### Aprendizados
@@ -243,7 +252,7 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
 #### <b>Soft Skills</b>
 
 <details>
-    <summary><b>Organização</b></summary><br>
+    <summary><b>Organização</b> — <code>Avançado</code></summary><br>
         <p>
             No começo do projeto os commits iam direto para a <code>main</code>, e um merge malfeito custou à equipe o retrabalho de recuperar o código de dois integrantes. Criei um fluxo com uma branch por sprint (<code>sprint1</code> a <code>sprint4</code>) e integração à <code>main</code> apenas por Pull Request, documentando o passo a passo para quem nunca tinha usado versionamento. O histórico ficou legível por ciclo de entrega, o que ajudou a mostrar a evolução do produto na apresentação final.
         </p>
@@ -268,7 +277,10 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
 <br>
 
 **Equipe:** Steam Ducks &nbsp;·&nbsp; **Projeto:** Pontual (Sistema de Ponto) &nbsp;·&nbsp; **Parceiro:** Altave <br>
-**Meu papel:** Desenvolvedor Front-end, com forte atuação na integração com a API &nbsp;·&nbsp; **Repositório:** [point-system](https://github.com/Steam-Ducks/point-system)
+**Meu papel:** Desenvolvedor Front-end, com forte atuação na integração com a API &nbsp;·&nbsp; **Repositório:** [point-system](https://github.com/Steam-Ducks/point-system) <br>
+**Tamanho da equipe:** 8 integrantes (1 P.O., 1 Scrum Master e 6 desenvolvedores) &nbsp;·&nbsp; **Sprints:** 3, de março a maio de 2025
+
+> **Escopo:** Backlog de 13 User Stories sobre os 5 requisitos funcionais do parceiro: cadastro de empresas e profissionais, filtros por data, empresa e profissional, extração de relatórios, dashboard com gráficos e API para consumo dos dados.
 
 > **Foco da minha atuação como Dev:** sem o papel de Scrum Master, este foi o semestre em que concentrei o tempo em código. Entreguei o espelho de ponto e o histórico de alterações em linha do tempo, os componentes de tabela e paginação reaproveitados em várias telas, a regra de jornada que atravessa a meia-noite e a integração do front-end com a API REST em Spring Boot.
 
@@ -295,6 +307,7 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
         <p>
             Minha entrega mais relevante do semestre. Desenvolvi as telas dinâmicas do espelho de ponto, permitindo que os gestores visualizassem os registros de cada colaborador com filtros por funcionário e intervalo de datas. Junto a isso, construí o histórico de alterações em formato de linha do tempo: cada edição em um registro — horário alterado, responsável pela modificação e data — fica registrada de forma clara e rastreável. Foi um trabalho iterativo, que passou pela criação do modal de registros, pelo redesenho da tabela de histórico e pela conexão com o endpoint que serve esses dados, trazendo transparência e auditabilidade ao sistema.
         </p>
+        <p><b>Pull Requests:</b> <a href="https://github.com/Steam-Ducks/ps-client/pull/36">ps-client#36</a> · <a href="https://github.com/Steam-Ducks/ps-client/pull/55">ps-client#55</a></p>
 </details>
 <br>
 
@@ -303,6 +316,7 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
         <p>
             Implementei a paginação e personalizei os componentes de DataTables usados nas listagens do sistema, adequando o comportamento padrão da biblioteca à identidade visual e às necessidades de navegação do produto. Esses componentes se tornaram base para várias telas da aplicação.
         </p>
+        <p><b>Pull Requests:</b> <a href="https://github.com/Steam-Ducks/ps-client/pull/20">ps-client#20</a> · <a href="https://github.com/Steam-Ducks/ps-client/pull/21">ps-client#21</a></p>
 </details>
 <br>
 
@@ -311,6 +325,7 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
         <p>
             Tratei a regra de jornada que atravessa a meia-noite, um caso que quebrava o cálculo de horas trabalhadas por assumir que entrada e saída ocorriam no mesmo dia. Também implementei a máscara monetária nos formulários de funcionário, incluindo o formulário de edição, garantindo que o valor-hora fosse digitado e persistido em formato consistente.
         </p>
+        <p><b>Pull Requests:</b> <a href="https://github.com/Steam-Ducks/ps-client/pull/53">ps-client#53</a> · <a href="https://github.com/Steam-Ducks/ps-client/pull/42">ps-client#42</a> · <a href="https://github.com/Steam-Ducks/ps-client/pull/54">ps-client#54</a></p>
 </details>
 <br>
 
@@ -337,7 +352,7 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
 #### <b>Soft Skills</b>
 
 <details>
-    <summary><b>Resolução de Problemas</b></summary><br>
+    <summary><b>Resolução de Problemas</b> — <code>Intermediário</code></summary><br>
         <p>
             Conferindo o cálculo de horas trabalhadas em uma amostra de registros, encontrei jornadas com total negativo. O código assumia que entrada e saída aconteciam no mesmo dia, o que falha no turno noturno, comum na operação de manutenção do cliente e pouco presente nos dados de teste. Tratei a jornada que atravessa a meia-noite e revisei os demais pontos de data e hora do sistema, já que o erro atingia uma das principais funcionalidades do produto.
         </p>
@@ -345,7 +360,7 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
 <br>
 
 <details>
-    <summary><b>Adaptabilidade</b></summary><br>
+    <summary><b>Adaptabilidade</b> — <code>Intermediário</code></summary><br>
         <p>
             O espelho de ponto e o histórico de alterações passaram por três formatos em sprints seguidas: o modal de registros, o redesenho da tabela após o feedback de pouca legibilidade com muitos dados e uma nova integração quando o endpoint mudou de contrato. Preferi tratar cada retorno como informação nova sobre o problema a defender a versão que já estava pronta.
         </p>
@@ -359,7 +374,10 @@ Atuo como Analista de Dados na Quero Educação, trabalhando com Python, SQL, Py
 <br>
 
 **Equipe:** Steam Ducks &nbsp;·&nbsp; **Projeto:** Trafegou &nbsp;·&nbsp; **Parceiro:** Prefeitura de São José dos Campos <br>
-**Meu papel:** Desenvolvedor Full-Stack &nbsp;·&nbsp; **Repositório:** [traffic-monitoring-system](https://github.com/Steam-Ducks/traffic-monitoring-system)
+**Meu papel:** Desenvolvedor Full-Stack &nbsp;·&nbsp; **Repositório:** [traffic-monitoring-system](https://github.com/Steam-Ducks/traffic-monitoring-system) <br>
+**Tamanho da equipe:** 8 integrantes (1 P.O., 1 Scrum Master e 6 desenvolvedores) &nbsp;·&nbsp; **Sprints:** 3, de setembro a novembro de 2025
+
+> **Escopo:** 12 User Stories, todas concluídas, sobre os 6 requisitos funcionais: tratamento dos dados recebidos em CSV, indicadores de tráfego, níveis de monitoramento, dashboard georreferenciado, dados externos complementares e alertas com protocolos de ação.
 
 > **Foco da minha atuação como Dev:** atuei nas duas pontas do produto. No back-end, modelei e implementei os indicadores de tráfego, o nível geral ponderado e as regras de disparo dos alertas, aplicando Strategy Pattern para manter o cálculo extensível; no front-end, desenvolvi a lógica dos gráficos do dashboard e os indicadores de tendência.
 
@@ -380,6 +398,7 @@ O back-end foi construído em Java com Spring Boot e o front-end em Vue.js com T
         <p>
             Trabalhei diretamente na parte analítica do produto. Implementei o cálculo da densidade de tráfego e da taxa de conformidade, criando as métricas agregadas na camada de consulta ao banco. Em seguida, expandi o modelo com novas métricas e implementei o nível geral ponderado, que combina os indicadores com pesos diferentes para produzir a nota consolidada de cada região. Também identifiquei e corrigi um erro no cálculo de um dos indicadores que distorcia a classificação.
         </p>
+        <p><b>Pull Request:</b> <a href="https://github.com/Steam-Ducks/tms-server/pull/14">tms-server#14</a></p>
 </details>
 <br>
 
@@ -388,6 +407,7 @@ O back-end foi construído em Java com Spring Boot e o front-end em Vue.js com T
         <p>
             Em vez de acumular condicionais para cada tipo de indicador, estruturei os indicadores atrás de uma interface comum aplicando o Strategy Pattern. Cada métrica passou a ser uma implementação independente, o que permitiu adicionar novos indicadores ao cálculo do nível sem alterar o código já existente — importante em um projeto em que o modelo de cálculo evoluiu a cada sprint.
         </p>
+        <p><b>Pull Request:</b> <a href="https://github.com/Steam-Ducks/tms-server/pull/16">tms-server#16</a></p>
 </details>
 <br>
 
@@ -396,6 +416,7 @@ O back-end foi construído em Java com Spring Boot e o front-end em Vue.js com T
         <p>
             Desenvolvi funcionalidades atravessando toda a arquitetura em camadas do Spring Boot: nova query no repository, novo método no service e criação do controller com o DTO correspondente para expor os dados ao front-end de forma desacoplada da entidade de banco.
         </p>
+        <p><b>Pull Request:</b> <a href="https://github.com/Steam-Ducks/tms-server/pull/18">tms-server#18</a></p>
 </details>
 <br>
 
@@ -404,6 +425,7 @@ O back-end foi construído em Java com Spring Boot e o front-end em Vue.js com T
         <p>
             Implementei as verificações de nível que determinam o disparo dos alertas automáticos, garantindo que uma região só gere notificação quando efetivamente atinge um patamar crítico — evitando tanto alertas perdidos quanto disparos indevidos.
         </p>
+        <p><b>Pull Request:</b> <a href="https://github.com/Steam-Ducks/tms-server/pull/25">tms-server#25</a></p>
 </details>
 <br>
 
@@ -412,6 +434,7 @@ O back-end foi construído em Java com Spring Boot e o front-end em Vue.js com T
         <p>
             No front-end, fiz a conexão entre back-end e interface e desenvolvi a lógica dos gráficos do dashboard: velocidade média semanal, velocidade por hora e taxa de conformidade. Na sprint final, construí os utilitários de tendência e um indicador ao lado de cada gráfico. O indicador mostra se cada métrica está melhorando ou piorando em relação ao período anterior. A funcionalidade responde à necessidade do gestor de saber se as ações tomadas surtiram efeito.
         </p>
+        <p><b>Pull Requests:</b> <a href="https://github.com/Steam-Ducks/tms-client/pull/16">tms-client#16</a> · <a href="https://github.com/Steam-Ducks/tms-client/pull/24">tms-client#24</a></p>
 </details>
 
 ### Aprendizados
@@ -441,7 +464,7 @@ O back-end foi construído em Java com Spring Boot e o front-end em Vue.js com T
 #### <b>Soft Skills</b>
 
 <details>
-    <summary><b>Pensamento analítico</b></summary><br>
+    <summary><b>Pensamento analítico</b> — <code>Intermediário</code></summary><br>
         <p>
             Depois de rodar o cálculo dos indicadores sobre a base completa, conferi a classificação região por região e uma delas aparecia como crítica mesmo com os dados de velocidade indicando trânsito fluindo. Como nada acusava erro, refiz o cálculo à mão e encontrei a distorção na fórmula de um dos indicadores, que corrigi antes de revalidar as demais regiões.
         </p>
@@ -449,7 +472,7 @@ O back-end foi construído em Java com Spring Boot e o front-end em Vue.js com T
 <br>
 
 <details>
-    <summary><b>Tradução de negócio para métrica</b></summary><br>
+    <summary><b>Tradução de negócio para métrica</b> — <code>Intermediário</code></summary><br>
         <p>
             A demanda da Prefeitura era saber onde o trânsito estava ruim, o que não se implementa da forma como chegou. Junto com a equipe, decompus o pedido em indicadores mensuráveis a partir dos dados disponíveis e implementei o nível geral ponderado, que consolida esses indicadores em uma nota de 1 a 5 por região. Mantive a nota auditável, com o detalhamento do que a compõe, porque um número sem explicação não sustenta decisão em gestão pública.
         </p>
@@ -464,7 +487,10 @@ O back-end foi construído em Java com Spring Boot e o front-end em Vue.js com T
 <br>
 
 **Equipe:** Steam Ducks &nbsp;·&nbsp; **Projeto:** SCAR &nbsp;·&nbsp; **Parceiro:** SIATT <br>
-**Meu papel:** Desenvolvedor Full-Stack, com foco em Engenharia de Dados &nbsp;·&nbsp; **Repositórios:** [strategic-cost-analytics](https://github.com/Steam-Ducks/strategic-cost-analytics) e [sca-api](https://github.com/Steam-Ducks/sca-api)
+**Meu papel:** Desenvolvedor Full-Stack, com foco em Engenharia de Dados &nbsp;·&nbsp; **Repositórios:** [strategic-cost-analytics](https://github.com/Steam-Ducks/strategic-cost-analytics) e [sca-api](https://github.com/Steam-Ducks/sca-api) <br>
+**Tamanho da equipe:** 8 integrantes (1 P.O., 1 Scrum Master e 6 desenvolvedores) &nbsp;·&nbsp; **Sprints:** 3, de março a maio de 2026
+
+> **Escopo:** Data Warehouse e plataforma analítica para responder às 8 perguntas de negócio do parceiro, entre elas o custo de materiais e de horas técnicas por projeto, o custo consolidado por programa, a evolução no tempo, o desvio em relação ao orçamento e o risco de estouro.
 
 > **Foco da minha atuação como Dev:** construí sozinho a fonte de dados do projeto (`sca-api`, com FastAPI e AWS S3). Do outro lado do contrato, construí a extração para a camada bronze do Data Warehouse, a auditoria do ETL, a tabela gold de evolução de custos com o endpoint que a expõe e a exportação de relatórios no front-end. A atuação em qualidade e CI somou-se a essas entregas de código, sem substituí-las.
 
@@ -495,6 +521,7 @@ A stack foi Python com Django no back-end, PostgreSQL como Data Warehouse, Vue.j
         <p>
             Depois, a API em <b>FastAPI</b> servida por Uvicorn, com três rotas: um <i>health check</i>, uma que lista os objetos disponíveis no bucket e uma que lê um Parquet específico do S3 e devolve os registros em JSON, com tratamento de exceção na resposta. As credenciais da AWS ficaram fora do código, carregadas por variáveis de ambiente.
         </p>
+        <p><b>Código:</b> <a href="https://github.com/Steam-Ducks/sca-api">repositório sca-api</a>, construído e versionado só por mim.</p>
 </details>
 <br>
 
@@ -503,6 +530,7 @@ A stack foi Python com Django no back-end, PostgreSQL como Data Warehouse, Vue.j
         <p>
             Com a fonte no ar, implementei a extração de dados dessa mesma API para as tabelas de <i>staging</i> no schema <b>bronze</b> do Data Warehouse — a primeira etapa do pipeline e a fundação sobre a qual todas as camadas seguintes foram construídas. O trabalho envolveu o consumo da API, a modelagem das tabelas de staging e a carga dos dados brutos preservando a fonte original. Ter construído os dois lados me deu uma visão rara para um projeto acadêmico: a de quem produz e a de quem consome o mesmo contrato de dados.
         </p>
+        <p><b>Pull Request:</b> <a href="https://github.com/Steam-Ducks/sca-server/pull/4">sca-server#4</a></p>
 </details>
 <br>
 
@@ -511,6 +539,7 @@ A stack foi Python com Django no back-end, PostgreSQL como Data Warehouse, Vue.j
         <p>
             Minha contribuição mais densa do semestre. Criei a tabela <code>audit.execution_logs</code>, que armazena os dados de cada execução do processo de ETL — objetivo, horário de início, duração e resultado — e implementei as funções de auditoria não apenas na camada bronze, mas também na silver. Também criei o model <code>AuditLogExec</code> para que esses registros pudessem ser consumidos por um dashboard. Sem isso, uma falha silenciosa no pipeline só apareceria quando um número saísse errado no relatório final; com a auditoria, ela aparece na origem.
         </p>
+        <p><b>Pull Request:</b> <a href="https://github.com/Steam-Ducks/sca-server/pull/17">sca-server#17</a></p>
 </details>
 <br>
 
@@ -519,6 +548,7 @@ A stack foi Python com Django no back-end, PostgreSQL como Data Warehouse, Vue.j
         <p>
             Construí a tabela <b>gold</b> que sustenta a análise da evolução de custos ao longo do tempo, incluindo os testes da camada gold, e em seguida implementei o endpoint que expõe esses dados para o front-end, com a configuração necessária e testes de qualidade. Essa entrega cobriu o caminho completo de uma pergunta de negócio: da modelagem dimensional ao dado disponível na tela.
         </p>
+        <p><b>Pull Requests:</b> <a href="https://github.com/Steam-Ducks/sca-server/pull/25">sca-server#25</a> · <a href="https://github.com/Steam-Ducks/sca-server/pull/31">sca-server#31</a></p>
 </details>
 <br>
 
@@ -527,6 +557,7 @@ A stack foi Python com Django no back-end, PostgreSQL como Data Warehouse, Vue.j
         <p>
             Implementei o endpoint de auditoria com filtro por período, que alimenta o dashboard de acompanhamento do ETL. Também fui responsável por correções em endpoints já existentes: o filtro de data no endpoint de custos e a coluna de timestamp que impedia o endpoint consolidado de expor os dados corretamente.
         </p>
+        <p><b>Pull Requests:</b> <a href="https://github.com/Steam-Ducks/sca-server/pull/20">sca-server#20</a> · <a href="https://github.com/Steam-Ducks/sca-server/pull/32">sca-server#32</a> · <a href="https://github.com/Steam-Ducks/sca-server/pull/68">sca-server#68</a></p>
 </details>
 <br>
 
@@ -535,6 +566,7 @@ A stack foi Python com Django no back-end, PostgreSQL como Data Warehouse, Vue.j
         <p>
             No front-end, implementei a exportação para Excel em todas as páginas analíticas do sistema — Dashboard, Consolidado, Horas Técnicas, Materiais e Orçamento — integrando a biblioteca <code>xlsx</code> ao projeto. Também corrigi o exportador CSV existente, que apresentava inconsistências na geração dos arquivos. É uma funcionalidade que parece simples, mas que é o que permite ao gestor levar o dado do sistema para dentro do processo decisório dele.
         </p>
+        <p><b>Pull Requests:</b> <a href="https://github.com/Steam-Ducks/sca-client/pull/62">sca-client#62</a> · <a href="https://github.com/Steam-Ducks/sca-client/pull/63">sca-client#63</a></p>
 </details>
 <br>
 
@@ -605,7 +637,7 @@ A stack foi Python com Django no back-end, PostgreSQL como Data Warehouse, Vue.j
 #### <b>Soft Skills</b>
 
 <details>
-    <summary><b>Iniciativa</b></summary><br>
+    <summary><b>Iniciativa</b> — <code>Intermediário</code></summary><br>
         <p>
             Os dados da SIATT chegaram como um pacote de CSVs e o caminho previsto era lê-los direto do disco, o que deixaria de fora a ingestão a partir de uma fonte externa, com rede, autenticação e falha de resposta. Propus construir essa fonte e assumi o trabalho em paralelo às minhas outras tarefas: criei o repositório <code>sca-api</code>, migrei os CSVs para Parquet em um bucket S3 e disponibilizei uma API em FastAPI. O pipeline da equipe passou a ser desenvolvido e testado contra uma ingestão HTTP real.
         </p>
@@ -613,7 +645,7 @@ A stack foi Python com Django no back-end, PostgreSQL como Data Warehouse, Vue.j
 <br>
 
 <details>
-    <summary><b>Rigor e rastreabilidade</b></summary><br>
+    <summary><b>Rigor e rastreabilidade</b> — <code>Avançado</code></summary><br>
         <p>
             Em uma execução do ETL, um número saiu diferente do esperado. A equipe levou um bom tempo para descobrir em que etapa a divergência tinha surgido, porque não havia registro nenhum das execuções. Criei a tabela <code>audit.execution_logs</code>, com objetivo, início, duração e resultado de cada execução, implementei a auditoria nas camadas bronze e silver e criei o model <code>AuditLogExec</code> para levar esses dados a um dashboard. Falhas que antes só apareciam no relatório final passaram a ser vistas na origem.
         </p>
@@ -621,7 +653,7 @@ A stack foi Python com Django no back-end, PostgreSQL como Data Warehouse, Vue.j
 <br>
 
 <details>
-    <summary><b>Zelo pela qualidade</b></summary><br>
+    <summary><b>Zelo pela qualidade</b> — <code>Avançado</code></summary><br>
         <p>
             Assumi o fluxo de Qualidade de Software do projeto e precisei sustentar uma decisão que a equipe recebeu com resistência: Code Review e CI aprovada antes de qualquer merge, pelo receio de que isso atrasasse as entregas. Em vez de cobrar o critério a cada sprint, desenhei o fluxo do refinamento da User Story até o fechamento da sprint e automatizei as verificações no GitHub Actions, com lint, testes unitários e de integração, smoke test, teste de carga e SonarQube acompanhando as métricas. Automatizado, o padrão virou parte do processo e se sustentou até o fim do semestre.
         </p>
@@ -636,7 +668,11 @@ A stack foi Python com Django no back-end, PostgreSQL como Data Warehouse, Vue.j
 <br>
 
 **Equipe:** Steam Ducks &nbsp;·&nbsp; **Projeto:** Akpedia &nbsp;·&nbsp; **Parceiro:** Akaer <br>
-**Meu papel:** Scrum Master &nbsp;·&nbsp; **Repositórios:** [akpedia](https://github.com/Steam-Ducks/akpedia) (parent) · [akpedia-server](https://github.com/Steam-Ducks/akpedia-server) · [akpedia-ml](https://github.com/Steam-Ducks/akpedia-ml) · [akpedia-client](https://github.com/Steam-Ducks/akpedia-client)
+**Meu papel:** Scrum Master &nbsp;·&nbsp; **Repositórios:** [akpedia](https://github.com/Steam-Ducks/akpedia) (parent) · [akpedia-server](https://github.com/Steam-Ducks/akpedia-server) · [akpedia-ml](https://github.com/Steam-Ducks/akpedia-ml) · [akpedia-client](https://github.com/Steam-Ducks/akpedia-client) <br>
+**Tamanho da equipe:** 5 integrantes (1 P.O., 1 Scrum Master e 3 desenvolvedores) &nbsp;·&nbsp; **Sprints:** 3, de setembro a novembro de 2026
+
+> **Escopo:** 14 User Stories em 3 épicos, todas concluídas: busca centralizada, busca com documentos reais e curadoria, e acesso seguro por setor com o chat com IA. <br>
+> **Fora do escopo:** Na Sprint 3, das 46 sugestões de tarefa do guia de planejamento, 20 ficaram de fora. Entre elas, trocar o banco de dados e escrever a autenticação do zero, que o PostgreSQL com pgvector e o Keycloak já cobriam. O compromisso da sprint foi de 26 tarefas, estimadas em 184 horas.
 
 > **Foco da minha atuação:** conduzi o Scrum e fui o responsável pelas decisões de arquitetura e pela escolha das tecnologias do projeto. Isso incluiu o desenho do RAG e a divisão de responsabilidades entre back-end e serviço de ML, o papel do Redis como fila de indexação, a modelagem do banco de dados (incluindo a camada vetorial e o modelo de acesso por setor) e a definição do chatbot com LLM local. Foi um trabalho de desenho e de decisão, não de implementação: a construção ficou com os desenvolvedores, e o meu papel foi definir as fronteiras entre os serviços, sustentar o porquê de cada escolha e revisar o que entrava.
 
@@ -649,6 +685,12 @@ A stack foi Python com Django no back-end, PostgreSQL como Data Warehouse, Vue.j
 **Solução:** O Akpedia é uma enciclopédia inteligente de documentos técnicos. O sistema recebe o documento, converte para PDF, extrai o texto, divide em trechos, gera *embeddings* e os armazena em um banco vetorial; a partir daí oferece dois modos de consulta sobre a mesma base: **busca semântica**, que devolve os documentos ranqueados por similaridade, e **chat com IA (RAG)**, que responde em linguagem natural citando os documentos usados. Toda consulta respeita o nível de acesso do setor do usuário, e nenhum documento entra na base sem passar por **curadoria humana**.
 
 A stack foi Vue 3 com TypeScript e Pinia no front-end, Java 17 com Spring Boot no back-end e Python 3.12 com FastAPI no serviço de ML. Os dados ficaram no PostgreSQL 16 com a extensão pgvector, como banco relacional e vetorial, e a fila de indexação no Redis 7 Streams. Completaram a stack o Keycloak para autenticação e autorização, o Gotenberg para conversão de documentos, o Ollama com o modelo Qwen 2.5 3B Instruct como LLM local, o nginx como entrada única e o Docker com Dev Container para o ambiente de desenvolvimento. O projeto foi organizado em quatro repositórios (um *parent* com submódulos e três de produto), com Jira e Confluence na gestão e GitHub Actions na integração contínua (CI).
+
+**Entregas por sprint:**
+
+- **Sprint 1 (7 a 27 de setembro):** tela inicial com busca centralizada sobre uma base de amostra, para validar a mecânica de busca antes de usar documentos reais da Akaer.
+- **Sprint 2 (5 a 25 de outubro):** upload de documentos, sugestão automática de categoria, fila e tela de curadoria com edição antes da aprovação, acompanhamento do status pelo autor e indexação do conteúdo com filtro por categoria.
+- **Sprint 3 (2 a 22 de novembro):** login com três níveis de acesso, visibilidade dos documentos por setor, área administrativa, consentimento de uso de dados e o chat com IA que aponta os documentos de origem.
 
 <div align="center">
 <img src="assets/akpedia-arquitetura.png" alt="Arquitetura base do Akpedia: client Vue, server Spring Boot, serviço de ML em Python e banco PostgreSQL com PGVector" width="820">
@@ -668,6 +710,7 @@ A stack foi Vue 3 com TypeScript e Pinia no front-end, Java 17 com Spring Boot n
         <p>
             Também definimos uma <b>entrada única</b> para a aplicação, com um proxy reverso à frente dos serviços: front-end, API e login passaram a ser servidos sob o mesmo endereço. A alternativa era cada serviço na sua porta, o que vinha nos custando uma sequência de problemas de CORS e de cookie entre origens, e que, mais adiante, complicaria a integração com o provedor de identidade.
         </p>
+        <p><b>Pull Requests:</b> <a href="https://github.com/Steam-Ducks/akpedia-server/pull/1">akpedia-server#1</a> · <a href="https://github.com/Steam-Ducks/akpedia-ml/pull/1">akpedia-ml#1</a> · <a href="https://github.com/Steam-Ducks/akpedia-client/pull/1">akpedia-client#1</a></p>
 </details>
 <br>
 
@@ -701,6 +744,7 @@ A stack foi Vue 3 com TypeScript e Pinia no front-end, Java 17 com Spring Boot n
         <div align="center">
         <img src="assets/akpedia-permissoes.png" alt="Tela de permissões por setor do Akpedia: matriz de setores por categorias de documento" width="700">
         </div>
+        <p><b>Pull Request:</b> <a href="https://github.com/Steam-Ducks/akpedia-server/pull/4">akpedia-server#4</a></p>
 </details>
 <br>
 
@@ -757,6 +801,7 @@ A stack foi Vue 3 com TypeScript e Pinia no front-end, Java 17 com Spring Boot n
         <p>
             Do lado do prompt, o sistema é instruído a responder <b>somente</b> com base nos trechos recebidos, a citar a fonte de cada item e a declarar explicitamente quando a resposta não está nos documentos.
         </p>
+        <p><b>Pull Requests:</b> <a href="https://github.com/Steam-Ducks/akpedia/pull/7">akpedia#7</a> · <a href="https://github.com/Steam-Ducks/akpedia-ml/pull/19">akpedia-ml#19</a></p>
 </details>
 <br>
 
@@ -835,7 +880,7 @@ A stack foi Vue 3 com TypeScript e Pinia no front-end, Java 17 com Spring Boot n
 #### <b>Soft Skills</b>
 
 <details>
-    <summary><b>Antecipação de risco</b></summary><br>
+    <summary><b>Antecipação de risco</b> — <code>Avançado</code></summary><br>
         <p>
             Boa parte do que desenhei nesse semestre existe por causa de falhas que ainda não tinham acontecido. Entre elas: o worker que morre no meio da indexação, a aprovação que é gravada mas não chega à fila, o prompt truncado em silêncio que faz o modelo responder sem as regras e o trecho de uma categoria restrita que chegaria ao LLM se o filtro fosse aplicado depois.
         </p>
@@ -843,7 +888,7 @@ A stack foi Vue 3 com TypeScript e Pinia no front-end, Java 17 com Spring Boot n
 <br>
 
 <details>
-    <summary><b>Tradução entre negócio e arquitetura</b></summary><br>
+    <summary><b>Tradução entre negócio e arquitetura</b> — <code>Avançado</code></summary><br>
         <p>
             O planejamento da Sprint 3 chegou como um guia com 46 sugestões de tarefa e uma stack sugerida que não era a nossa. Em vez de executar o guia, confrontei cada item com o código que já existia e com o que o parceiro realmente precisava, e reduzi o escopo a 26 tarefas estimadas em 184 horas. O ganho não foi cortar trabalho: foi descobrir que a matriz de permissões já estava modelada, que o banco não precisava ser trocado e que a autenticação não precisava ser escrita, o que liberou o time para entregar o chat e o controle de acesso na mesma sprint.
         </p>
@@ -851,7 +896,7 @@ A stack foi Vue 3 com TypeScript e Pinia no front-end, Java 17 com Spring Boot n
 <br>
 
 <details>
-    <summary><b>Responsabilidade sobre dado sensível</b></summary><br>
+    <summary><b>Responsabilidade sobre dado sensível</b> — <code>Avançado</code></summary><br>
         <p>
             Trabalhar com documentação técnica de uma empresa de engenharia aeronáutica impõe um limite que não é negociável por conveniência de implementação. Sustentei esse limite nas duas pontas: o conteúdo dos documentos não sai da infraestrutura do projeto, o que levou ao LLM local em um container sem porta publicada; e o acesso é verificado na origem da consulta, não na apresentação do resultado. Em um sistema que responde em linguagem natural, confiar que o modelo vai omitir o que não deveria ver é uma garantia que não existe.
         </p>
